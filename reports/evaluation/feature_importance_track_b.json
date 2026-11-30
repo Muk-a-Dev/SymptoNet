@@ -1,0 +1,970 @@
+{
+  "track": "track_b",
+  "selected_model_id": "hist_gradient_boosting",
+  "selected_model_name": "Hist Gradient Boosting",
+  "top_10_features": [
+    {
+      "feature": "typhoid_culture_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Blood/Stool Culture for Salmonella enterica (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.06805,
+      "importance_std": 0.00361
+    },
+    {
+      "feature": "dengue_ns1_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Dengue NS1 Rapid Antigen Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.06652,
+      "importance_std": 0.00407
+    },
+    {
+      "feature": "malaria_rapid_test_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Malaria Pan/Pf Rapid Diagnostic Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.05132,
+      "importance_std": 0.00249
+    },
+    {
+      "feature": "covid_pcr_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated SARS-CoV-2 RT-PCR Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.04817,
+      "importance_std": 0.00289
+    },
+    {
+      "feature": "hepatitis_b_anti_hbc_igm_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Hepatitis B Core IgM Antibody (Anti-HBc IgM) (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.02003,
+      "importance_std": 0.00241
+    },
+    {
+      "feature": "fever_duration_days",
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "description": "Number of days with fever",
+      "importance_mean": 0.01861,
+      "importance_std": 0.00476
+    },
+    {
+      "feature": "hepatitis_b_surface_antigen_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Hepatitis B Surface Antigen (HBsAg) Immunoassay (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.01809,
+      "importance_std": 0.00254
+    },
+    {
+      "feature": "tb_molecular_test_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Sputum Nucleic Acid Amplification / NAAT (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.01654,
+      "importance_std": 0.00307
+    },
+    {
+      "feature": "cough_duration_days",
+      "group": "Symptoms & Vitals",
+      "unit": "days",
+      "description": "Duration of persistent cough in days",
+      "importance_mean": 0.01324,
+      "importance_std": 0.00224
+    },
+    {
+      "feature": "breathlessness_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Simulated dyspnea severity score",
+      "importance_mean": 0.01078,
+      "importance_std": 0.00483
+    }
+  ],
+  "top_20_features": [
+    {
+      "feature": "typhoid_culture_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Blood/Stool Culture for Salmonella enterica (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.06805,
+      "importance_std": 0.00361
+    },
+    {
+      "feature": "dengue_ns1_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Dengue NS1 Rapid Antigen Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.06652,
+      "importance_std": 0.00407
+    },
+    {
+      "feature": "malaria_rapid_test_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Malaria Pan/Pf Rapid Diagnostic Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.05132,
+      "importance_std": 0.00249
+    },
+    {
+      "feature": "covid_pcr_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated SARS-CoV-2 RT-PCR Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.04817,
+      "importance_std": 0.00289
+    },
+    {
+      "feature": "hepatitis_b_anti_hbc_igm_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Hepatitis B Core IgM Antibody (Anti-HBc IgM) (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.02003,
+      "importance_std": 0.00241
+    },
+    {
+      "feature": "fever_duration_days",
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "description": "Number of days with fever",
+      "importance_mean": 0.01861,
+      "importance_std": 0.00476
+    },
+    {
+      "feature": "hepatitis_b_surface_antigen_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Hepatitis B Surface Antigen (HBsAg) Immunoassay (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.01809,
+      "importance_std": 0.00254
+    },
+    {
+      "feature": "tb_molecular_test_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Sputum Nucleic Acid Amplification / NAAT (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.01654,
+      "importance_std": 0.00307
+    },
+    {
+      "feature": "cough_duration_days",
+      "group": "Symptoms & Vitals",
+      "unit": "days",
+      "description": "Duration of persistent cough in days",
+      "importance_mean": 0.01324,
+      "importance_std": 0.00224
+    },
+    {
+      "feature": "breathlessness_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Simulated dyspnea severity score",
+      "importance_mean": 0.01078,
+      "importance_std": 0.00483
+    },
+    {
+      "feature": "bilirubin_mg_dl",
+      "group": "Liver Biochemistry",
+      "unit": "mg/dL",
+      "description": "Total serum bilirubin",
+      "importance_mean": 0.00853,
+      "importance_std": 0.00288
+    },
+    {
+      "feature": "oxygen_saturation_percent",
+      "group": "Symptoms & Vitals",
+      "unit": "%",
+      "description": "Peripheral capillary blood oxygen saturation (SpO2)",
+      "importance_mean": 0.00471,
+      "importance_std": 0.00344
+    },
+    {
+      "feature": "symptom_duration_days",
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "description": "Duration of present symptoms in days",
+      "importance_mean": 0.0045,
+      "importance_std": 0.00237
+    },
+    {
+      "feature": "crp_mg_l",
+      "group": "CBC & Inflammation",
+      "unit": "mg/L",
+      "description": "Serum C-Reactive Protein inflammatory marker",
+      "importance_mean": 0.00439,
+      "importance_std": 0.00371
+    },
+    {
+      "feature": "hemoglobin_g_dl",
+      "group": "CBC & Inflammation",
+      "unit": "g/dL",
+      "description": "Hemoglobin concentration",
+      "importance_mean": 0.00301,
+      "importance_std": 0.00274
+    },
+    {
+      "feature": "diarrhea_present",
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "description": "Loose or watery bowel movements indicator",
+      "importance_mean": 0.0023,
+      "importance_std": 0.00108
+    },
+    {
+      "feature": "neutrophil_percent",
+      "group": "CBC & Inflammation",
+      "unit": "%",
+      "description": "Differential neutrophil percentage",
+      "importance_mean": 0.00184,
+      "importance_std": 0.00164
+    },
+    {
+      "feature": "temperature_c",
+      "group": "Symptoms & Vitals",
+      "unit": "\u00b0C",
+      "description": "Measured body temperature in Celsius",
+      "importance_mean": 0.00163,
+      "importance_std": 0.00332
+    },
+    {
+      "feature": "wbc_count",
+      "group": "CBC & Inflammation",
+      "unit": "cells/\u00b5L",
+      "description": "Total White Blood Cell Count",
+      "importance_mean": 0.00145,
+      "importance_std": 0.00229
+    },
+    {
+      "feature": "abdominal_pain_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Abdominal pain severity score",
+      "importance_mean": 0.00134,
+      "importance_std": 0.00319
+    }
+  ],
+  "all_permutation_importances": [
+    {
+      "feature": "typhoid_culture_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Blood/Stool Culture for Salmonella enterica (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.06805,
+      "importance_std": 0.00361
+    },
+    {
+      "feature": "dengue_ns1_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Dengue NS1 Rapid Antigen Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.06652,
+      "importance_std": 0.00407
+    },
+    {
+      "feature": "malaria_rapid_test_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Malaria Pan/Pf Rapid Diagnostic Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.05132,
+      "importance_std": 0.00249
+    },
+    {
+      "feature": "covid_pcr_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated SARS-CoV-2 RT-PCR Test (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.04817,
+      "importance_std": 0.00289
+    },
+    {
+      "feature": "hepatitis_b_anti_hbc_igm_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Hepatitis B Core IgM Antibody (Anti-HBc IgM) (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.02003,
+      "importance_std": 0.00241
+    },
+    {
+      "feature": "fever_duration_days",
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "description": "Number of days with fever",
+      "importance_mean": 0.01861,
+      "importance_std": 0.00476
+    },
+    {
+      "feature": "hepatitis_b_surface_antigen_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Hepatitis B Surface Antigen (HBsAg) Immunoassay (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.01809,
+      "importance_std": 0.00254
+    },
+    {
+      "feature": "tb_molecular_test_result",
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "description": "Simulated Sputum Nucleic Acid Amplification / NAAT (-1=not performed, 0=neg, 1=pos)",
+      "importance_mean": 0.01654,
+      "importance_std": 0.00307
+    },
+    {
+      "feature": "cough_duration_days",
+      "group": "Symptoms & Vitals",
+      "unit": "days",
+      "description": "Duration of persistent cough in days",
+      "importance_mean": 0.01324,
+      "importance_std": 0.00224
+    },
+    {
+      "feature": "breathlessness_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Simulated dyspnea severity score",
+      "importance_mean": 0.01078,
+      "importance_std": 0.00483
+    },
+    {
+      "feature": "bilirubin_mg_dl",
+      "group": "Liver Biochemistry",
+      "unit": "mg/dL",
+      "description": "Total serum bilirubin",
+      "importance_mean": 0.00853,
+      "importance_std": 0.00288
+    },
+    {
+      "feature": "oxygen_saturation_percent",
+      "group": "Symptoms & Vitals",
+      "unit": "%",
+      "description": "Peripheral capillary blood oxygen saturation (SpO2)",
+      "importance_mean": 0.00471,
+      "importance_std": 0.00344
+    },
+    {
+      "feature": "symptom_duration_days",
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "description": "Duration of present symptoms in days",
+      "importance_mean": 0.0045,
+      "importance_std": 0.00237
+    },
+    {
+      "feature": "crp_mg_l",
+      "group": "CBC & Inflammation",
+      "unit": "mg/L",
+      "description": "Serum C-Reactive Protein inflammatory marker",
+      "importance_mean": 0.00439,
+      "importance_std": 0.00371
+    },
+    {
+      "feature": "hemoglobin_g_dl",
+      "group": "CBC & Inflammation",
+      "unit": "g/dL",
+      "description": "Hemoglobin concentration",
+      "importance_mean": 0.00301,
+      "importance_std": 0.00274
+    },
+    {
+      "feature": "diarrhea_present",
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "description": "Loose or watery bowel movements indicator",
+      "importance_mean": 0.0023,
+      "importance_std": 0.00108
+    },
+    {
+      "feature": "neutrophil_percent",
+      "group": "CBC & Inflammation",
+      "unit": "%",
+      "description": "Differential neutrophil percentage",
+      "importance_mean": 0.00184,
+      "importance_std": 0.00164
+    },
+    {
+      "feature": "temperature_c",
+      "group": "Symptoms & Vitals",
+      "unit": "\u00b0C",
+      "description": "Measured body temperature in Celsius",
+      "importance_mean": 0.00163,
+      "importance_std": 0.00332
+    },
+    {
+      "feature": "wbc_count",
+      "group": "CBC & Inflammation",
+      "unit": "cells/\u00b5L",
+      "description": "Total White Blood Cell Count",
+      "importance_mean": 0.00145,
+      "importance_std": 0.00229
+    },
+    {
+      "feature": "abdominal_pain_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Abdominal pain severity score",
+      "importance_mean": 0.00134,
+      "importance_std": 0.00319
+    },
+    {
+      "feature": "contaminated_food_water_exposure",
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "description": "Simulated consumption of unhygienic/street food or untreated water",
+      "importance_mean": 0.00097,
+      "importance_std": 0.00087
+    },
+    {
+      "feature": "rash_present",
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "description": "Erythematous, petechial or maculopapular rash indicator",
+      "importance_mean": 0.0009,
+      "importance_std": 2e-05
+    },
+    {
+      "feature": "nausea_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Nausea severity score",
+      "importance_mean": 0.00062,
+      "importance_std": 0.0013
+    },
+    {
+      "feature": "headache_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Cephalea / headache severity score",
+      "importance_mean": 0.00053,
+      "importance_std": 0.00153
+    },
+    {
+      "feature": "jaundice_present",
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "description": "Scleral icterus or skin jaundice indicator",
+      "importance_mean": 0.00051,
+      "importance_std": 0.00045
+    },
+    {
+      "feature": "platelet_count",
+      "group": "CBC & Inflammation",
+      "unit": "/\u00b5L",
+      "description": "Total Platelet Count",
+      "importance_mean": 0.00037,
+      "importance_std": 0.00281
+    },
+    {
+      "feature": "alt_u_l",
+      "group": "Liver Biochemistry",
+      "unit": "U/L",
+      "description": "Alanine Aminotransferase (ALT/SGPT)",
+      "importance_mean": 0.00035,
+      "importance_std": 0.00176
+    },
+    {
+      "feature": "lymphocyte_percent",
+      "group": "CBC & Inflammation",
+      "unit": "%",
+      "description": "Differential lymphocyte percentage",
+      "importance_mean": 0.00014,
+      "importance_std": 0.00119
+    },
+    {
+      "feature": "heart_rate_bpm",
+      "group": "Symptoms & Vitals",
+      "unit": "bpm",
+      "description": "Resting heart rate in beats per minute",
+      "importance_mean": 9e-05,
+      "importance_std": 0.0014
+    },
+    {
+      "feature": "unintentional_weight_loss_present",
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "description": "Simulated involuntary loss of >5% body weight",
+      "importance_mean": -0.0,
+      "importance_std": 0.00098
+    },
+    {
+      "feature": "respiratory_contact_exposure",
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "description": "Close contact with symptomatic respiratory case",
+      "importance_mean": -4e-05,
+      "importance_std": 0.00094
+    },
+    {
+      "feature": "joint_pain_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Arthralgia / joint pain severity score",
+      "importance_mean": -0.00034,
+      "importance_std": 0.00294
+    },
+    {
+      "feature": "recent_travel_exposure",
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "description": "Simulated travel to endemic zone indicator",
+      "importance_mean": -0.00038,
+      "importance_std": 0.00041
+    },
+    {
+      "feature": "night_sweats_present",
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "description": "Simulated drenching nocturnal sweats indicator",
+      "importance_mean": -0.00089,
+      "importance_std": 0.00093
+    },
+    {
+      "feature": "mosquito_exposure",
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "description": "Simulated recent mosquito bite/exposure indicator",
+      "importance_mean": -0.00194,
+      "importance_std": 0.00102
+    },
+    {
+      "feature": "muscle_pain_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Myalgia / muscle pain severity score",
+      "importance_mean": -0.00232,
+      "importance_std": 0.00255
+    },
+    {
+      "feature": "fatigue_score_0_10",
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "description": "Fatigue and generalized malaise severity score",
+      "importance_mean": -0.00238,
+      "importance_std": 0.00153
+    },
+    {
+      "feature": "age_years",
+      "group": "Demographic & Exposure",
+      "unit": "years",
+      "description": "Simulated age in years",
+      "importance_mean": -0.00304,
+      "importance_std": 0.00111
+    },
+    {
+      "feature": "procalcitonin_ng_ml",
+      "group": "CBC & Inflammation",
+      "unit": "ng/mL",
+      "description": "Serum procalcitonin biomarker",
+      "importance_mean": -0.00348,
+      "importance_std": 0.00281
+    },
+    {
+      "feature": "ast_u_l",
+      "group": "Liver Biochemistry",
+      "unit": "U/L",
+      "description": "Aspartate Aminotransferase (AST/SGOT)",
+      "importance_mean": -0.00454,
+      "importance_std": 0.00237
+    }
+  ],
+  "tree_based_importances": [
+    {
+      "feature": "cough_duration_days",
+      "group": "Symptoms & Vitals",
+      "importance": 0.08553
+    },
+    {
+      "feature": "dengue_ns1_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.0845
+    },
+    {
+      "feature": "typhoid_culture_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.07441
+    },
+    {
+      "feature": "covid_pcr_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.07305
+    },
+    {
+      "feature": "malaria_rapid_test_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.06859
+    },
+    {
+      "feature": "alt_u_l",
+      "group": "Liver Biochemistry",
+      "importance": 0.05923
+    },
+    {
+      "feature": "symptom_duration_days",
+      "group": "Demographic & Exposure",
+      "importance": 0.04273
+    },
+    {
+      "feature": "hepatitis_b_anti_hbc_igm_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.04009
+    },
+    {
+      "feature": "tb_molecular_test_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.03838
+    },
+    {
+      "feature": "fever_duration_days",
+      "group": "Demographic & Exposure",
+      "importance": 0.03803
+    },
+    {
+      "feature": "ast_u_l",
+      "group": "Liver Biochemistry",
+      "importance": 0.03776
+    },
+    {
+      "feature": "crp_mg_l",
+      "group": "CBC & Inflammation",
+      "importance": 0.03775
+    },
+    {
+      "feature": "bilirubin_mg_dl",
+      "group": "Liver Biochemistry",
+      "importance": 0.03434
+    },
+    {
+      "feature": "temperature_c",
+      "group": "Symptoms & Vitals",
+      "importance": 0.03301
+    },
+    {
+      "feature": "platelet_count",
+      "group": "CBC & Inflammation",
+      "importance": 0.02723
+    },
+    {
+      "feature": "hepatitis_b_surface_antigen_result",
+      "group": "Diagnostic Tests",
+      "importance": 0.02541
+    },
+    {
+      "feature": "procalcitonin_ng_ml",
+      "group": "CBC & Inflammation",
+      "importance": 0.02227
+    },
+    {
+      "feature": "oxygen_saturation_percent",
+      "group": "Symptoms & Vitals",
+      "importance": 0.02148
+    },
+    {
+      "feature": "breathlessness_score_0_10",
+      "group": "Symptoms & Vitals",
+      "importance": 0.019
+    },
+    {
+      "feature": "hemoglobin_g_dl",
+      "group": "CBC & Inflammation",
+      "importance": 0.01466
+    }
+  ],
+  "logistic_regression_top_coefficients": {
+    "COVID-19": [
+      {
+        "feature": "cough_duration_days",
+        "coefficient": 1.6502
+      },
+      {
+        "feature": "covid_pcr_result",
+        "coefficient": 1.167
+      },
+      {
+        "feature": "bilirubin_mg_dl",
+        "coefficient": -0.7099
+      },
+      {
+        "feature": "oxygen_saturation_percent",
+        "coefficient": -0.5969
+      },
+      {
+        "feature": "breathlessness_score_0_10",
+        "coefficient": 0.5749
+      },
+      {
+        "feature": "procalcitonin_ng_ml",
+        "coefficient": -0.4448
+      },
+      {
+        "feature": "abdominal_pain_score_0_10",
+        "coefficient": -0.3958
+      },
+      {
+        "feature": "jaundice_present",
+        "coefficient": -0.3286
+      },
+      {
+        "feature": "symptom_duration_days",
+        "coefficient": -0.282
+      },
+      {
+        "feature": "neutrophil_percent",
+        "coefficient": 0.2493
+      }
+    ],
+    "Dengue": [
+      {
+        "feature": "cough_duration_days",
+        "coefficient": -1.5258
+      },
+      {
+        "feature": "symptom_duration_days",
+        "coefficient": -1.2665
+      },
+      {
+        "feature": "dengue_ns1_result",
+        "coefficient": 0.9968
+      },
+      {
+        "feature": "fever_duration_days",
+        "coefficient": 0.7136
+      },
+      {
+        "feature": "platelet_count",
+        "coefficient": -0.6373
+      },
+      {
+        "feature": "bilirubin_mg_dl",
+        "coefficient": -0.5661
+      },
+      {
+        "feature": "covid_pcr_result",
+        "coefficient": -0.5194
+      },
+      {
+        "feature": "muscle_pain_score_0_10",
+        "coefficient": 0.4125
+      },
+      {
+        "feature": "joint_pain_score_0_10",
+        "coefficient": 0.3944
+      },
+      {
+        "feature": "alt_u_l",
+        "coefficient": 0.3916
+      }
+    ],
+    "Hepatitis B": [
+      {
+        "feature": "fever_duration_days",
+        "coefficient": -1.2873
+      },
+      {
+        "feature": "bilirubin_mg_dl",
+        "coefficient": 1.1313
+      },
+      {
+        "feature": "cough_duration_days",
+        "coefficient": -1.1124
+      },
+      {
+        "feature": "alt_u_l",
+        "coefficient": 1.1084
+      },
+      {
+        "feature": "hepatitis_b_surface_antigen_result",
+        "coefficient": 1.0723
+      },
+      {
+        "feature": "hepatitis_b_anti_hbc_igm_result",
+        "coefficient": 0.9097
+      },
+      {
+        "feature": "symptom_duration_days",
+        "coefficient": 0.776
+      },
+      {
+        "feature": "ast_u_l",
+        "coefficient": 0.737
+      },
+      {
+        "feature": "dengue_ns1_result",
+        "coefficient": -0.3681
+      },
+      {
+        "feature": "breathlessness_score_0_10",
+        "coefficient": -0.3558
+      }
+    ],
+    "Malaria": [
+      {
+        "feature": "bilirubin_mg_dl",
+        "coefficient": 1.0351
+      },
+      {
+        "feature": "malaria_rapid_test_result",
+        "coefficient": 0.8723
+      },
+      {
+        "feature": "cough_duration_days",
+        "coefficient": -0.8718
+      },
+      {
+        "feature": "hemoglobin_g_dl",
+        "coefficient": -0.6093
+      },
+      {
+        "feature": "ast_u_l",
+        "coefficient": 0.5767
+      },
+      {
+        "feature": "alt_u_l",
+        "coefficient": 0.5348
+      },
+      {
+        "feature": "temperature_c",
+        "coefficient": 0.4512
+      },
+      {
+        "feature": "fever_duration_days",
+        "coefficient": -0.4193
+      },
+      {
+        "feature": "procalcitonin_ng_ml",
+        "coefficient": 0.3605
+      },
+      {
+        "feature": "heart_rate_bpm",
+        "coefficient": 0.339
+      }
+    ],
+    "No Target Pattern Detected": [
+      {
+        "feature": "fever_duration_days",
+        "coefficient": -0.6287
+      },
+      {
+        "feature": "bilirubin_mg_dl",
+        "coefficient": -0.5226
+      },
+      {
+        "feature": "temperature_c",
+        "coefficient": -0.506
+      },
+      {
+        "feature": "ast_u_l",
+        "coefficient": -0.4592
+      },
+      {
+        "feature": "hemoglobin_g_dl",
+        "coefficient": 0.3682
+      },
+      {
+        "feature": "symptom_duration_days",
+        "coefficient": 0.2846
+      },
+      {
+        "feature": "tb_molecular_test_result",
+        "coefficient": -0.2663
+      },
+      {
+        "feature": "hepatitis_b_surface_antigen_result",
+        "coefficient": -0.2494
+      },
+      {
+        "feature": "platelet_count",
+        "coefficient": 0.2035
+      },
+      {
+        "feature": "night_sweats_present",
+        "coefficient": -0.1997
+      }
+    ],
+    "Tuberculosis": [
+      {
+        "feature": "cough_duration_days",
+        "coefficient": 2.0106
+      },
+      {
+        "feature": "alt_u_l",
+        "coefficient": -1.5801
+      },
+      {
+        "feature": "ast_u_l",
+        "coefficient": -1.3446
+      },
+      {
+        "feature": "tb_molecular_test_result",
+        "coefficient": 1.0013
+      },
+      {
+        "feature": "symptom_duration_days",
+        "coefficient": 0.7075
+      },
+      {
+        "feature": "oxygen_saturation_percent",
+        "coefficient": -0.478
+      },
+      {
+        "feature": "procalcitonin_ng_ml",
+        "coefficient": -0.4194
+      },
+      {
+        "feature": "platelet_count",
+        "coefficient": 0.3844
+      },
+      {
+        "feature": "hepatitis_b_surface_antigen_result",
+        "coefficient": -0.3777
+      },
+      {
+        "feature": "breathlessness_score_0_10",
+        "coefficient": 0.3739
+      }
+    ],
+    "Typhoid Fever": [
+      {
+        "feature": "fever_duration_days",
+        "coefficient": 1.1182
+      },
+      {
+        "feature": "typhoid_culture_result",
+        "coefficient": 0.9561
+      },
+      {
+        "feature": "oxygen_saturation_percent",
+        "coefficient": 0.5101
+      },
+      {
+        "feature": "abdominal_pain_score_0_10",
+        "coefficient": 0.4562
+      },
+      {
+        "feature": "alt_u_l",
+        "coefficient": -0.3973
+      },
+      {
+        "feature": "breathlessness_score_0_10",
+        "coefficient": -0.3266
+      },
+      {
+        "feature": "symptom_duration_days",
+        "coefficient": -0.3249
+      },
+      {
+        "feature": "contaminated_food_water_exposure",
+        "coefficient": 0.3024
+      },
+      {
+        "feature": "nausea_score_0_10",
+        "coefficient": 0.2882
+      },
+      {
+        "feature": "muscle_pain_score_0_10",
+        "coefficient": -0.2881
+      }
+    ]
+  },
+  "methodological_caveats": "Feature importance in this platform indicates association within the simulated data distributions, not biological causation or clinical necessity. High importance should never be interpreted as clinical proof that an isolated symptom proves or causes an infection."
+}

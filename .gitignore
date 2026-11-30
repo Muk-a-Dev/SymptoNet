@@ -1,15 +1,16 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 .pytest_cache/
+.env
+
+# Trained models are large and are rebuilt by `python scripts/train_compare.py`
+*.joblib
 
 # Node
-web/node_modules/
-web/dist/
-
-# Trained models are large (about 70 MB) and are rebuilt by `python -m pipeline.train`
-models/*.joblib
+node_modules/
+dist/
 
 # OS / editor
 .DS_Store

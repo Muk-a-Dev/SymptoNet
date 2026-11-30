@@ -1,0 +1,434 @@
+{
+  "dataset_name": "MediLens AI Synthetic Communicable Disease Dataset",
+  "random_seed": 42,
+  "total_records": 5600,
+  "total_features": 40,
+  "target_column": "disease_pattern",
+  "num_classes": 7,
+  "classes": [
+    "Dengue",
+    "Malaria",
+    "Typhoid Fever",
+    "Tuberculosis",
+    "COVID-19",
+    "Hepatitis B",
+    "No Target Pattern Detected"
+  ],
+  "missing_values": 0,
+  "duplicate_records": 0,
+  "infinite_values": 0,
+  "class_counts": {
+    "Hepatitis B": 800,
+    "Typhoid Fever": 800,
+    "Tuberculosis": 800,
+    "COVID-19": 800,
+    "Malaria": 800,
+    "Dengue": 800,
+    "No Target Pattern Detected": 800
+  },
+  "feature_summary": {
+    "age_years": {
+      "group": "Demographic & Exposure",
+      "unit": "years",
+      "type": "float",
+      "observed_min": 1.0,
+      "observed_max": 90.0,
+      "mean": 35.29,
+      "std": 17.54,
+      "median": 35.0
+    },
+    "symptom_duration_days": {
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "type": "float",
+      "observed_min": 1.0,
+      "observed_max": 55.0,
+      "mean": 10.46,
+      "std": 8.73,
+      "median": 7.9
+    },
+    "fever_duration_days": {
+      "group": "Demographic & Exposure",
+      "unit": "days",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 39.3,
+      "mean": 6.13,
+      "std": 5.79,
+      "median": 4.7
+    },
+    "recent_travel_exposure": {
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.4,
+      "std": 0.49,
+      "median": 0.0
+    },
+    "mosquito_exposure": {
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.38,
+      "std": 0.48,
+      "median": 0.0
+    },
+    "respiratory_contact_exposure": {
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.3,
+      "std": 0.46,
+      "median": 0.0
+    },
+    "contaminated_food_water_exposure": {
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.29,
+      "std": 0.45,
+      "median": 0.0
+    },
+    "night_sweats_present": {
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.28,
+      "std": 0.45,
+      "median": 0.0
+    },
+    "unintentional_weight_loss_present": {
+      "group": "Demographic & Exposure",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.26,
+      "std": 0.44,
+      "median": 0.0
+    },
+    "temperature_c": {
+      "group": "Symptoms & Vitals",
+      "unit": "\u00b0C",
+      "type": "float",
+      "observed_min": 36.0,
+      "observed_max": 41.2,
+      "mean": 38.31,
+      "std": 1.03,
+      "median": 38.32
+    },
+    "heart_rate_bpm": {
+      "group": "Symptoms & Vitals",
+      "unit": "bpm",
+      "type": "float",
+      "observed_min": 54.0,
+      "observed_max": 145.0,
+      "mean": 88.42,
+      "std": 16.26,
+      "median": 88.0
+    },
+    "oxygen_saturation_percent": {
+      "group": "Symptoms & Vitals",
+      "unit": "%",
+      "type": "float",
+      "observed_min": 81.4,
+      "observed_max": 100.0,
+      "mean": 96.45,
+      "std": 2.57,
+      "median": 97.0
+    },
+    "cough_duration_days": {
+      "group": "Symptoms & Vitals",
+      "unit": "days",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 52.0,
+      "mean": 5.03,
+      "std": 7.56,
+      "median": 2.0
+    },
+    "breathlessness_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 2.86,
+      "std": 2.3,
+      "median": 2.4
+    },
+    "fatigue_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 6.79,
+      "std": 2.34,
+      "median": 7.1
+    },
+    "headache_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 5.57,
+      "std": 2.53,
+      "median": 5.7
+    },
+    "muscle_pain_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 5.25,
+      "std": 2.47,
+      "median": 5.4
+    },
+    "joint_pain_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 4.85,
+      "std": 2.49,
+      "median": 4.9
+    },
+    "nausea_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 4.94,
+      "std": 2.6,
+      "median": 5.1
+    },
+    "abdominal_pain_score_0_10": {
+      "group": "Symptoms & Vitals",
+      "unit": "scale 0-10",
+      "type": "float",
+      "observed_min": 0.0,
+      "observed_max": 10.0,
+      "mean": 4.37,
+      "std": 2.6,
+      "median": 4.3
+    },
+    "rash_present": {
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.2,
+      "std": 0.4,
+      "median": 0.0
+    },
+    "jaundice_present": {
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.21,
+      "std": 0.41,
+      "median": 0.0
+    },
+    "diarrhea_present": {
+      "group": "Symptoms & Vitals",
+      "unit": "0/1",
+      "type": "binary",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "mean": 0.29,
+      "std": 0.45,
+      "median": 0.0
+    },
+    "wbc_count": {
+      "group": "CBC & Inflammation",
+      "unit": "cells/\u00b5L",
+      "type": "float",
+      "observed_min": 1600.0,
+      "observed_max": 18000.0,
+      "mean": 6155.9,
+      "std": 2237.58,
+      "median": 5991.0
+    },
+    "platelet_count": {
+      "group": "CBC & Inflammation",
+      "unit": "/\u00b5L",
+      "type": "float",
+      "observed_min": 18000.0,
+      "observed_max": 490000.0,
+      "mean": 187085.92,
+      "std": 85172.76,
+      "median": 182343.5
+    },
+    "hemoglobin_g_dl": {
+      "group": "CBC & Inflammation",
+      "unit": "g/dL",
+      "type": "float",
+      "observed_min": 6.5,
+      "observed_max": 18.2,
+      "mean": 12.52,
+      "std": 2.03,
+      "median": 12.6
+    },
+    "neutrophil_percent": {
+      "group": "CBC & Inflammation",
+      "unit": "%",
+      "type": "float",
+      "observed_min": 30.0,
+      "observed_max": 92.0,
+      "mean": 63.39,
+      "std": 12.16,
+      "median": 63.5
+    },
+    "lymphocyte_percent": {
+      "group": "CBC & Inflammation",
+      "unit": "%",
+      "type": "float",
+      "observed_min": 5.0,
+      "observed_max": 62.0,
+      "mean": 27.78,
+      "std": 10.5,
+      "median": 27.5
+    },
+    "crp_mg_l": {
+      "group": "CBC & Inflammation",
+      "unit": "mg/L",
+      "type": "float",
+      "observed_min": 0.2,
+      "observed_max": 152.6,
+      "mean": 43.08,
+      "std": 28.76,
+      "median": 42.4
+    },
+    "procalcitonin_ng_ml": {
+      "group": "CBC & Inflammation",
+      "unit": "ng/mL",
+      "type": "float",
+      "observed_min": 0.01,
+      "observed_max": 3.58,
+      "mean": 0.58,
+      "std": 0.53,
+      "median": 0.46
+    },
+    "alt_u_l": {
+      "group": "Liver Biochemistry",
+      "unit": "U/L",
+      "type": "float",
+      "observed_min": 10.0,
+      "observed_max": 1367.7,
+      "mean": 120.11,
+      "std": 175.38,
+      "median": 64.4
+    },
+    "ast_u_l": {
+      "group": "Liver Biochemistry",
+      "unit": "U/L",
+      "type": "float",
+      "observed_min": 10.0,
+      "observed_max": 1236.8,
+      "mean": 117.05,
+      "std": 148.5,
+      "median": 71.4
+    },
+    "bilirubin_mg_dl": {
+      "group": "Liver Biochemistry",
+      "unit": "mg/dL",
+      "type": "float",
+      "observed_min": 0.2,
+      "observed_max": 14.3,
+      "mean": 1.94,
+      "std": 1.93,
+      "median": 1.32
+    },
+    "dengue_ns1_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.12,
+      "std": 0.59,
+      "median": 0.0
+    },
+    "malaria_rapid_test_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.12,
+      "std": 0.6,
+      "median": 0.0
+    },
+    "typhoid_culture_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.11,
+      "std": 0.59,
+      "median": 0.0
+    },
+    "tb_molecular_test_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.11,
+      "std": 0.59,
+      "median": 0.0
+    },
+    "covid_pcr_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.11,
+      "std": 0.6,
+      "median": 0.0
+    },
+    "hepatitis_b_surface_antigen_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.12,
+      "std": 0.59,
+      "median": 0.0
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+      "group": "Diagnostic Tests",
+      "unit": "code (-1/0/1)",
+      "type": "categorical_test",
+      "observed_min": -1.0,
+      "observed_max": 1.0,
+      "mean": -0.12,
+      "std": 0.59,
+      "median": 0.0
+    }
+  },
+  "range_violations_count": 0,
+  "range_violations": [],
+  "validation_status": "PASSED"
+}

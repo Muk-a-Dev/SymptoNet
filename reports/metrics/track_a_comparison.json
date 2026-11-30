@@ -1,0 +1,878 @@
+{
+  "track": "track_a",
+  "feature_count": 33,
+  "features": [
+    "age_years",
+    "symptom_duration_days",
+    "fever_duration_days",
+    "recent_travel_exposure",
+    "mosquito_exposure",
+    "respiratory_contact_exposure",
+    "contaminated_food_water_exposure",
+    "night_sweats_present",
+    "unintentional_weight_loss_present",
+    "temperature_c",
+    "heart_rate_bpm",
+    "oxygen_saturation_percent",
+    "cough_duration_days",
+    "breathlessness_score_0_10",
+    "fatigue_score_0_10",
+    "headache_score_0_10",
+    "muscle_pain_score_0_10",
+    "joint_pain_score_0_10",
+    "nausea_score_0_10",
+    "abdominal_pain_score_0_10",
+    "rash_present",
+    "jaundice_present",
+    "diarrhea_present",
+    "wbc_count",
+    "platelet_count",
+    "hemoglobin_g_dl",
+    "neutrophil_percent",
+    "lymphocyte_percent",
+    "crp_mg_l",
+    "procalcitonin_ng_ml",
+    "alt_u_l",
+    "ast_u_l",
+    "bilirubin_mg_dl"
+  ],
+  "test_sample_count": 1120,
+  "selected_model_id": "hist_gradient_boosting",
+  "selected_model_name": "Hist Gradient Boosting",
+  "models": [
+    {
+      "model_id": "dummy",
+      "model_name": "Dummy Baseline",
+      "track": "track_a",
+      "accuracy": 0.1545,
+      "balanced_accuracy": 0.1545,
+      "macro_precision": 0.1539,
+      "weighted_precision": 0.1539,
+      "macro_recall": 0.1545,
+      "weighted_recall": 0.1545,
+      "macro_f1": 0.1541,
+      "weighted_f1": 0.1541,
+      "roc_auc_macro_ovr": 0.5068,
+      "log_loss": 30.4762,
+      "cv_f1_macro_mean": 0.1446,
+      "cv_f1_macro_std": 0.0087,
+      "training_time_sec": 0.0069,
+      "inference_latency_ms": 0.0087,
+      "per_class_metrics": {
+        "COVID-19": {
+          "precision": 0.1479,
+          "recall": 0.1562,
+          "f1": 0.152,
+          "support": 160
+        },
+        "Dengue": {
+          "precision": 0.1645,
+          "recall": 0.1562,
+          "f1": 0.1603,
+          "support": 160
+        },
+        "Hepatitis B": {
+          "precision": 0.1189,
+          "recall": 0.1062,
+          "f1": 0.1122,
+          "support": 160
+        },
+        "Malaria": {
+          "precision": 0.1667,
+          "recall": 0.175,
+          "f1": 0.1707,
+          "support": 160
+        },
+        "No Target Pattern Detected": {
+          "precision": 0.1484,
+          "recall": 0.1437,
+          "f1": 0.146,
+          "support": 160
+        },
+        "Tuberculosis": {
+          "precision": 0.179,
+          "recall": 0.1812,
+          "f1": 0.1801,
+          "support": 160
+        },
+        "Typhoid Fever": {
+          "precision": 0.152,
+          "recall": 0.1625,
+          "f1": 0.1571,
+          "support": 160
+        }
+      },
+      "confusion_matrix": [
+        [
+          25,
+          27,
+          19,
+          25,
+          17,
+          21,
+          26
+        ],
+        [
+          17,
+          25,
+          24,
+          17,
+          28,
+          24,
+          25
+        ],
+        [
+          35,
+          21,
+          17,
+          26,
+          29,
+          17,
+          15
+        ],
+        [
+          23,
+          17,
+          23,
+          28,
+          19,
+          22,
+          28
+        ],
+        [
+          24,
+          15,
+          24,
+          28,
+          23,
+          18,
+          28
+        ],
+        [
+          24,
+          26,
+          19,
+          21,
+          18,
+          29,
+          23
+        ],
+        [
+          21,
+          21,
+          17,
+          23,
+          21,
+          31,
+          26
+        ]
+      ],
+      "classes": [
+        "COVID-19",
+        "Dengue",
+        "Hepatitis B",
+        "Malaria",
+        "No Target Pattern Detected",
+        "Tuberculosis",
+        "Typhoid Fever"
+      ],
+      "artifact_file": "models/track_a/dummy.joblib",
+      "is_selected": false
+    },
+    {
+      "model_id": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "track": "track_a",
+      "accuracy": 0.8187,
+      "balanced_accuracy": 0.8188,
+      "macro_precision": 0.8243,
+      "weighted_precision": 0.8243,
+      "macro_recall": 0.8188,
+      "weighted_recall": 0.8187,
+      "macro_f1": 0.8198,
+      "weighted_f1": 0.8198,
+      "roc_auc_macro_ovr": 0.9462,
+      "log_loss": 0.7168,
+      "cv_f1_macro_mean": 0.827,
+      "cv_f1_macro_std": 0.0091,
+      "training_time_sec": 0.1791,
+      "inference_latency_ms": 0.0161,
+      "per_class_metrics": {
+        "COVID-19": {
+          "precision": 0.875,
+          "recall": 0.8313,
+          "f1": 0.8526,
+          "support": 160
+        },
+        "Dengue": {
+          "precision": 0.7301,
+          "recall": 0.7438,
+          "f1": 0.7368,
+          "support": 160
+        },
+        "Hepatitis B": {
+          "precision": 0.9172,
+          "recall": 0.8313,
+          "f1": 0.8721,
+          "support": 160
+        },
+        "Malaria": {
+          "precision": 0.7647,
+          "recall": 0.7312,
+          "f1": 0.7476,
+          "support": 160
+        },
+        "No Target Pattern Detected": {
+          "precision": 0.7245,
+          "recall": 0.8875,
+          "f1": 0.7978,
+          "support": 160
+        },
+        "Tuberculosis": {
+          "precision": 0.9474,
+          "recall": 0.9,
+          "f1": 0.9231,
+          "support": 160
+        },
+        "Typhoid Fever": {
+          "precision": 0.8113,
+          "recall": 0.8063,
+          "f1": 0.8088,
+          "support": 160
+        }
+      },
+      "confusion_matrix": [
+        [
+          133,
+          5,
+          0,
+          0,
+          14,
+          8,
+          0
+        ],
+        [
+          3,
+          119,
+          1,
+          15,
+          11,
+          0,
+          11
+        ],
+        [
+          0,
+          2,
+          133,
+          9,
+          16,
+          0,
+          0
+        ],
+        [
+          1,
+          17,
+          9,
+          117,
+          0,
+          0,
+          16
+        ],
+        [
+          4,
+          9,
+          2,
+          0,
+          142,
+          0,
+          3
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          8,
+          144,
+          0
+        ],
+        [
+          3,
+          11,
+          0,
+          12,
+          5,
+          0,
+          129
+        ]
+      ],
+      "classes": [
+        "COVID-19",
+        "Dengue",
+        "Hepatitis B",
+        "Malaria",
+        "No Target Pattern Detected",
+        "Tuberculosis",
+        "Typhoid Fever"
+      ],
+      "artifact_file": "models/track_a/logistic_regression.joblib",
+      "is_selected": false
+    },
+    {
+      "model_id": "decision_tree",
+      "model_name": "Decision Tree",
+      "track": "track_a",
+      "accuracy": 0.7161,
+      "balanced_accuracy": 0.7161,
+      "macro_precision": 0.7236,
+      "weighted_precision": 0.7236,
+      "macro_recall": 0.7161,
+      "weighted_recall": 0.7161,
+      "macro_f1": 0.7182,
+      "weighted_f1": 0.7182,
+      "roc_auc_macro_ovr": 0.8946,
+      "log_loss": 3.9197,
+      "cv_f1_macro_mean": 0.7071,
+      "cv_f1_macro_std": 0.0116,
+      "training_time_sec": 0.1119,
+      "inference_latency_ms": 0.0102,
+      "per_class_metrics": {
+        "COVID-19": {
+          "precision": 0.7466,
+          "recall": 0.6813,
+          "f1": 0.7124,
+          "support": 160
+        },
+        "Dengue": {
+          "precision": 0.555,
+          "recall": 0.6625,
+          "f1": 0.604,
+          "support": 160
+        },
+        "Hepatitis B": {
+          "precision": 0.8456,
+          "recall": 0.7875,
+          "f1": 0.8155,
+          "support": 160
+        },
+        "Malaria": {
+          "precision": 0.6319,
+          "recall": 0.6438,
+          "f1": 0.6378,
+          "support": 160
+        },
+        "No Target Pattern Detected": {
+          "precision": 0.7045,
+          "recall": 0.775,
+          "f1": 0.7381,
+          "support": 160
+        },
+        "Tuberculosis": {
+          "precision": 0.8874,
+          "recall": 0.8375,
+          "f1": 0.8617,
+          "support": 160
+        },
+        "Typhoid Fever": {
+          "precision": 0.6944,
+          "recall": 0.625,
+          "f1": 0.6579,
+          "support": 160
+        }
+      },
+      "confusion_matrix": [
+        [
+          109,
+          8,
+          0,
+          5,
+          15,
+          13,
+          10
+        ],
+        [
+          4,
+          106,
+          4,
+          19,
+          11,
+          0,
+          16
+        ],
+        [
+          0,
+          5,
+          126,
+          10,
+          15,
+          0,
+          4
+        ],
+        [
+          6,
+          31,
+          9,
+          103,
+          0,
+          0,
+          11
+        ],
+        [
+          7,
+          12,
+          7,
+          3,
+          124,
+          4,
+          3
+        ],
+        [
+          17,
+          1,
+          1,
+          0,
+          7,
+          134,
+          0
+        ],
+        [
+          3,
+          28,
+          2,
+          23,
+          4,
+          0,
+          100
+        ]
+      ],
+      "classes": [
+        "COVID-19",
+        "Dengue",
+        "Hepatitis B",
+        "Malaria",
+        "No Target Pattern Detected",
+        "Tuberculosis",
+        "Typhoid Fever"
+      ],
+      "artifact_file": "models/track_a/decision_tree.joblib",
+      "is_selected": false
+    },
+    {
+      "model_id": "random_forest",
+      "model_name": "Random Forest",
+      "track": "track_a",
+      "accuracy": 0.8232,
+      "balanced_accuracy": 0.8232,
+      "macro_precision": 0.8303,
+      "weighted_precision": 0.8303,
+      "macro_recall": 0.8232,
+      "weighted_recall": 0.8232,
+      "macro_f1": 0.8245,
+      "weighted_f1": 0.8245,
+      "roc_auc_macro_ovr": 0.9419,
+      "log_loss": 0.7507,
+      "cv_f1_macro_mean": 0.8219,
+      "cv_f1_macro_std": 0.0131,
+      "training_time_sec": 0.8625,
+      "inference_latency_ms": 0.3662,
+      "per_class_metrics": {
+        "COVID-19": {
+          "precision": 0.8684,
+          "recall": 0.825,
+          "f1": 0.8462,
+          "support": 160
+        },
+        "Dengue": {
+          "precision": 0.7485,
+          "recall": 0.7812,
+          "f1": 0.7645,
+          "support": 160
+        },
+        "Hepatitis B": {
+          "precision": 0.9429,
+          "recall": 0.825,
+          "f1": 0.88,
+          "support": 160
+        },
+        "Malaria": {
+          "precision": 0.7722,
+          "recall": 0.7625,
+          "f1": 0.7673,
+          "support": 160
+        },
+        "No Target Pattern Detected": {
+          "precision": 0.7236,
+          "recall": 0.9,
+          "f1": 0.8022,
+          "support": 160
+        },
+        "Tuberculosis": {
+          "precision": 0.9474,
+          "recall": 0.9,
+          "f1": 0.9231,
+          "support": 160
+        },
+        "Typhoid Fever": {
+          "precision": 0.8092,
+          "recall": 0.7688,
+          "f1": 0.7885,
+          "support": 160
+        }
+      },
+      "confusion_matrix": [
+        [
+          132,
+          4,
+          0,
+          1,
+          14,
+          8,
+          1
+        ],
+        [
+          2,
+          125,
+          0,
+          11,
+          12,
+          0,
+          10
+        ],
+        [
+          0,
+          3,
+          132,
+          7,
+          16,
+          0,
+          2
+        ],
+        [
+          1,
+          16,
+          8,
+          122,
+          0,
+          0,
+          13
+        ],
+        [
+          5,
+          8,
+          0,
+          0,
+          144,
+          0,
+          3
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          8,
+          144,
+          0
+        ],
+        [
+          4,
+          11,
+          0,
+          17,
+          5,
+          0,
+          123
+        ]
+      ],
+      "classes": [
+        "COVID-19",
+        "Dengue",
+        "Hepatitis B",
+        "Malaria",
+        "No Target Pattern Detected",
+        "Tuberculosis",
+        "Typhoid Fever"
+      ],
+      "artifact_file": "models/track_a/random_forest.joblib",
+      "is_selected": false
+    },
+    {
+      "model_id": "extra_trees",
+      "model_name": "Extra Trees",
+      "track": "track_a",
+      "accuracy": 0.8179,
+      "balanced_accuracy": 0.8179,
+      "macro_precision": 0.8248,
+      "weighted_precision": 0.8248,
+      "macro_recall": 0.8179,
+      "weighted_recall": 0.8179,
+      "macro_f1": 0.819,
+      "weighted_f1": 0.819,
+      "roc_auc_macro_ovr": 0.9418,
+      "log_loss": 0.817,
+      "cv_f1_macro_mean": 0.8265,
+      "cv_f1_macro_std": 0.008,
+      "training_time_sec": 0.5631,
+      "inference_latency_ms": 0.4394,
+      "per_class_metrics": {
+        "COVID-19": {
+          "precision": 0.8675,
+          "recall": 0.8187,
+          "f1": 0.8424,
+          "support": 160
+        },
+        "Dengue": {
+          "precision": 0.7225,
+          "recall": 0.7812,
+          "f1": 0.7508,
+          "support": 160
+        },
+        "Hepatitis B": {
+          "precision": 0.9371,
+          "recall": 0.8375,
+          "f1": 0.8845,
+          "support": 160
+        },
+        "Malaria": {
+          "precision": 0.7584,
+          "recall": 0.7063,
+          "f1": 0.7314,
+          "support": 160
+        },
+        "No Target Pattern Detected": {
+          "precision": 0.7236,
+          "recall": 0.9,
+          "f1": 0.8022,
+          "support": 160
+        },
+        "Tuberculosis": {
+          "precision": 0.9474,
+          "recall": 0.9,
+          "f1": 0.9231,
+          "support": 160
+        },
+        "Typhoid Fever": {
+          "precision": 0.817,
+          "recall": 0.7812,
+          "f1": 0.7987,
+          "support": 160
+        }
+      },
+      "confusion_matrix": [
+        [
+          131,
+          5,
+          0,
+          2,
+          14,
+          8,
+          0
+        ],
+        [
+          0,
+          125,
+          0,
+          12,
+          12,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          134,
+          10,
+          16,
+          0,
+          0
+        ],
+        [
+          4,
+          21,
+          8,
+          113,
+          0,
+          0,
+          14
+        ],
+        [
+          4,
+          9,
+          0,
+          0,
+          144,
+          0,
+          3
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          8,
+          144,
+          0
+        ],
+        [
+          4,
+          13,
+          1,
+          12,
+          5,
+          0,
+          125
+        ]
+      ],
+      "classes": [
+        "COVID-19",
+        "Dengue",
+        "Hepatitis B",
+        "Malaria",
+        "No Target Pattern Detected",
+        "Tuberculosis",
+        "Typhoid Fever"
+      ],
+      "artifact_file": "models/track_a/extra_trees.joblib",
+      "is_selected": false
+    },
+    {
+      "model_id": "hist_gradient_boosting",
+      "model_name": "Hist Gradient Boosting",
+      "track": "track_a",
+      "accuracy": 0.825,
+      "balanced_accuracy": 0.825,
+      "macro_precision": 0.8324,
+      "weighted_precision": 0.8324,
+      "macro_recall": 0.825,
+      "weighted_recall": 0.825,
+      "macro_f1": 0.8265,
+      "weighted_f1": 0.8265,
+      "roc_auc_macro_ovr": 0.9424,
+      "log_loss": 0.876,
+      "cv_f1_macro_mean": 0.8271,
+      "cv_f1_macro_std": 0.0125,
+      "training_time_sec": 3.8929,
+      "inference_latency_ms": 0.1038,
+      "per_class_metrics": {
+        "COVID-19": {
+          "precision": 0.8904,
+          "recall": 0.8125,
+          "f1": 0.8497,
+          "support": 160
+        },
+        "Dengue": {
+          "precision": 0.759,
+          "recall": 0.7875,
+          "f1": 0.773,
+          "support": 160
+        },
+        "Hepatitis B": {
+          "precision": 0.9433,
+          "recall": 0.8313,
+          "f1": 0.8837,
+          "support": 160
+        },
+        "Malaria": {
+          "precision": 0.761,
+          "recall": 0.7562,
+          "f1": 0.7586,
+          "support": 160
+        },
+        "No Target Pattern Detected": {
+          "precision": 0.7222,
+          "recall": 0.8938,
+          "f1": 0.7989,
+          "support": 160
+        },
+        "Tuberculosis": {
+          "precision": 0.9474,
+          "recall": 0.9,
+          "f1": 0.9231,
+          "support": 160
+        },
+        "Typhoid Fever": {
+          "precision": 0.8038,
+          "recall": 0.7937,
+          "f1": 0.7987,
+          "support": 160
+        }
+      },
+      "confusion_matrix": [
+        [
+          130,
+          4,
+          0,
+          3,
+          14,
+          8,
+          1
+        ],
+        [
+          0,
+          126,
+          0,
+          12,
+          12,
+          0,
+          10
+        ],
+        [
+          0,
+          1,
+          133,
+          8,
+          16,
+          0,
+          2
+        ],
+        [
+          0,
+          16,
+          8,
+          121,
+          0,
+          0,
+          15
+        ],
+        [
+          6,
+          8,
+          0,
+          0,
+          143,
+          0,
+          3
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          8,
+          144,
+          0
+        ],
+        [
+          2,
+          11,
+          0,
+          15,
+          5,
+          0,
+          127
+        ]
+      ],
+      "classes": [
+        "COVID-19",
+        "Dengue",
+        "Hepatitis B",
+        "Malaria",
+        "No Target Pattern Detected",
+        "Tuberculosis",
+        "Typhoid Fever"
+      ],
+      "artifact_file": "models/track_a/hist_gradient_boosting.joblib",
+      "is_selected": true
+    }
+  ]
+}

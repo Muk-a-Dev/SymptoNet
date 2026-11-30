@@ -1,0 +1,1442 @@
+{
+ "source": "data/ground_truth/communicable_disease_dataset.csv",
+ "rows": 5600,
+ "fever_longer_than_symptoms": 220,
+ "classes": [
+  {
+   "name": "COVID-19",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 35.4,
+     "q1": 22.95,
+     "q3": 47.8,
+     "mean": 35.296
+    },
+    "symptom_duration_days": {
+     "median": 6.1,
+     "q1": 3.9,
+     "q3": 8.3,
+     "mean": 6.566
+    },
+    "fever_duration_days": {
+     "median": 4.65,
+     "q1": 2.8,
+     "q3": 6.4,
+     "mean": 4.967
+    },
+    "recent_travel_exposure": {
+     "share": 0.425
+    },
+    "mosquito_exposure": {
+     "share": 0.228
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.6
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.2
+    },
+    "night_sweats_present": {
+     "share": 0.188
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.151
+    },
+    "temperature_c": {
+     "median": 38.47,
+     "q1": 37.828,
+     "q3": 38.98,
+     "mean": 38.429
+    },
+    "heart_rate_bpm": {
+     "median": 93.0,
+     "q1": 83.0,
+     "q3": 104.0,
+     "mean": 93.179
+    },
+    "oxygen_saturation_percent": {
+     "median": 93.95,
+     "q1": 90.975,
+     "q3": 96.625,
+     "mean": 93.6
+    },
+    "cough_duration_days": {
+     "median": 6.35,
+     "q1": 4.0,
+     "q3": 8.6,
+     "mean": 6.731
+    },
+    "breathlessness_score_0_10": {
+     "median": 5.3,
+     "q1": 3.4,
+     "q3": 7.1,
+     "mean": 5.281
+    },
+    "fatigue_score_0_10": {
+     "median": 7.4,
+     "q1": 6.1,
+     "q3": 8.6,
+     "mean": 7.191
+    },
+    "headache_score_0_10": {
+     "median": 5.6,
+     "q1": 4.1,
+     "q3": 7.3,
+     "mean": 5.646
+    },
+    "muscle_pain_score_0_10": {
+     "median": 5.9,
+     "q1": 4.3,
+     "q3": 7.5,
+     "mean": 5.797
+    },
+    "joint_pain_score_0_10": {
+     "median": 4.7,
+     "q1": 3.2,
+     "q3": 6.4,
+     "mean": 4.759
+    },
+    "nausea_score_0_10": {
+     "median": 4.4,
+     "q1": 2.9,
+     "q3": 6.2,
+     "mean": 4.481
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 3.4,
+     "q1": 1.9,
+     "q3": 5.0,
+     "mean": 3.516
+    },
+    "rash_present": {
+     "share": 0.158
+    },
+    "jaundice_present": {
+     "share": 0.07
+    },
+    "diarrhea_present": {
+     "share": 0.299
+    },
+    "wbc_count": {
+     "median": 6218.0,
+     "q1": 4827.5,
+     "q3": 7789.0,
+     "mean": 6323.203
+    },
+    "platelet_count": {
+     "median": 209573.0,
+     "q1": 159580.0,
+     "q3": 255956.0,
+     "mean": 209945.954
+    },
+    "hemoglobin_g_dl": {
+     "median": 13.1,
+     "q1": 11.8,
+     "q3": 14.2,
+     "mean": 13.056
+    },
+    "neutrophil_percent": {
+     "median": 72.25,
+     "q1": 64.575,
+     "q3": 79.925,
+     "mean": 71.689
+    },
+    "lymphocyte_percent": {
+     "median": 20.1,
+     "q1": 14.3,
+     "q3": 25.825,
+     "mean": 20.52
+    },
+    "crp_mg_l": {
+     "median": 60.75,
+     "q1": 42.275,
+     "q3": 80.65,
+     "mean": 61.125
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.51,
+     "q1": 0.24,
+     "q3": 0.78,
+     "mean": 0.541
+    },
+    "alt_u_l": {
+     "median": 60.95,
+     "q1": 38.9,
+     "q3": 81.7,
+     "mean": 62.338
+    },
+    "ast_u_l": {
+     "median": 66.75,
+     "q1": 43.25,
+     "q3": 90.7,
+     "mean": 68.851
+    },
+    "bilirubin_mg_dl": {
+     "median": 1.19,
+     "q1": 0.798,
+     "q3": 1.6,
+     "mean": 1.219
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.018,
+     "not_done": 0.241
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.036,
+     "not_done": 0.236
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.035,
+     "not_done": 0.247
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.03,
+     "not_done": 0.239
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.913,
+     "not_done": 0.151
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.021,
+     "not_done": 0.226
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.03,
+     "not_done": 0.242
+    }
+   }
+  },
+  {
+   "name": "Dengue",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 34.95,
+     "q1": 23.475,
+     "q3": 47.7,
+     "mean": 35.847
+    },
+    "symptom_duration_days": {
+     "median": 6.1,
+     "q1": 4.075,
+     "q3": 8.1,
+     "mean": 6.365
+    },
+    "fever_duration_days": {
+     "median": 4.5,
+     "q1": 2.9,
+     "q3": 6.3,
+     "mean": 4.916
+    },
+    "recent_travel_exposure": {
+     "share": 0.464
+    },
+    "mosquito_exposure": {
+     "share": 0.614
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.216
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.26
+    },
+    "night_sweats_present": {
+     "share": 0.159
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.12
+    },
+    "temperature_c": {
+     "median": 39.02,
+     "q1": 38.43,
+     "q3": 39.562,
+     "mean": 38.983
+    },
+    "heart_rate_bpm": {
+     "median": 95.0,
+     "q1": 86.0,
+     "q3": 107.0,
+     "mean": 95.679
+    },
+    "oxygen_saturation_percent": {
+     "median": 97.1,
+     "q1": 96.1,
+     "q3": 98.1,
+     "mean": 97.102
+    },
+    "cough_duration_days": {
+     "median": 1.2,
+     "q1": 0.5,
+     "q3": 2.4,
+     "mean": 1.767
+    },
+    "breathlessness_score_0_10": {
+     "median": 2.2,
+     "q1": 1.1,
+     "q3": 3.4,
+     "mean": 2.276
+    },
+    "fatigue_score_0_10": {
+     "median": 7.5,
+     "q1": 6.1,
+     "q3": 8.6,
+     "mean": 7.276
+    },
+    "headache_score_0_10": {
+     "median": 7.1,
+     "q1": 5.775,
+     "q3": 8.6,
+     "mean": 7.058
+    },
+    "muscle_pain_score_0_10": {
+     "median": 7.3,
+     "q1": 5.9,
+     "q3": 8.5,
+     "mean": 7.115
+    },
+    "joint_pain_score_0_10": {
+     "median": 7.1,
+     "q1": 5.4,
+     "q3": 8.5,
+     "mean": 6.858
+    },
+    "nausea_score_0_10": {
+     "median": 5.8,
+     "q1": 4.3,
+     "q3": 7.3,
+     "mean": 5.722
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 5.0,
+     "q1": 3.2,
+     "q3": 6.5,
+     "mean": 4.913
+    },
+    "rash_present": {
+     "share": 0.476
+    },
+    "jaundice_present": {
+     "share": 0.122
+    },
+    "diarrhea_present": {
+     "share": 0.304
+    },
+    "wbc_count": {
+     "median": 4564.0,
+     "q1": 3609.0,
+     "q3": 5680.25,
+     "mean": 4692.329
+    },
+    "platelet_count": {
+     "median": 97739.0,
+     "q1": 68502.75,
+     "q3": 132398.5,
+     "mean": 104319.229
+    },
+    "hemoglobin_g_dl": {
+     "median": 13.6,
+     "q1": 12.3,
+     "q3": 15.0,
+     "mean": 13.613
+    },
+    "neutrophil_percent": {
+     "median": 57.4,
+     "q1": 49.5,
+     "q3": 65.2,
+     "mean": 57.299
+    },
+    "lymphocyte_percent": {
+     "median": 33.65,
+     "q1": 25.775,
+     "q3": 40.925,
+     "mean": 33.424
+    },
+    "crp_mg_l": {
+     "median": 38.85,
+     "q1": 22.9,
+     "q3": 54.6,
+     "mean": 39.458
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.49,
+     "q1": 0.24,
+     "q3": 0.77,
+     "mean": 0.55
+    },
+    "alt_u_l": {
+     "median": 92.55,
+     "q1": 55.5,
+     "q3": 124.525,
+     "mean": 93.158
+    },
+    "ast_u_l": {
+     "median": 104.45,
+     "q1": 63.025,
+     "q3": 148.825,
+     "mean": 108.26
+    },
+    "bilirubin_mg_dl": {
+     "median": 1.28,
+     "q1": 0.758,
+     "q3": 1.82,
+     "mean": 1.344
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.912,
+     "not_done": 0.191
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.014,
+     "not_done": 0.264
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.031,
+     "not_done": 0.241
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.032,
+     "not_done": 0.251
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.032,
+     "not_done": 0.292
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.031,
+     "not_done": 0.237
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.02,
+     "not_done": 0.25
+    }
+   }
+  },
+  {
+   "name": "Hepatitis B",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 35.2,
+     "q1": 22.3,
+     "q3": 47.3,
+     "mean": 34.835
+    },
+    "symptom_duration_days": {
+     "median": 14.7,
+     "q1": 9.3,
+     "q3": 19.325,
+     "mean": 14.667
+    },
+    "fever_duration_days": {
+     "median": 3.5,
+     "q1": 1.6,
+     "q3": 5.225,
+     "mean": 3.514
+    },
+    "recent_travel_exposure": {
+     "share": 0.347
+    },
+    "mosquito_exposure": {
+     "share": 0.286
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.182
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.284
+    },
+    "night_sweats_present": {
+     "share": 0.241
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.44
+    },
+    "temperature_c": {
+     "median": 37.52,
+     "q1": 37.1,
+     "q3": 37.962,
+     "mean": 37.611
+    },
+    "heart_rate_bpm": {
+     "median": 80.0,
+     "q1": 70.0,
+     "q3": 88.25,
+     "mean": 80.15
+    },
+    "oxygen_saturation_percent": {
+     "median": 97.5,
+     "q1": 96.7,
+     "q3": 98.4,
+     "mean": 97.548
+    },
+    "cough_duration_days": {
+     "median": 0.8,
+     "q1": 0.4,
+     "q3": 1.7,
+     "mean": 1.241
+    },
+    "breathlessness_score_0_10": {
+     "median": 1.5,
+     "q1": 0.6,
+     "q3": 2.5,
+     "mean": 1.624
+    },
+    "fatigue_score_0_10": {
+     "median": 7.5,
+     "q1": 6.3,
+     "q3": 8.9,
+     "mean": 7.335
+    },
+    "headache_score_0_10": {
+     "median": 4.7,
+     "q1": 3.2,
+     "q3": 6.125,
+     "mean": 4.65
+    },
+    "muscle_pain_score_0_10": {
+     "median": 4.8,
+     "q1": 3.2,
+     "q3": 6.4,
+     "mean": 4.799
+    },
+    "joint_pain_score_0_10": {
+     "median": 5.1,
+     "q1": 3.3,
+     "q3": 6.9,
+     "mean": 4.965
+    },
+    "nausea_score_0_10": {
+     "median": 6.7,
+     "q1": 5.175,
+     "q3": 8.1,
+     "mean": 6.453
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 6.1,
+     "q1": 4.4,
+     "q3": 7.7,
+     "mean": 5.902
+    },
+    "rash_present": {
+     "share": 0.181
+    },
+    "jaundice_present": {
+     "share": 0.641
+    },
+    "diarrhea_present": {
+     "share": 0.271
+    },
+    "wbc_count": {
+     "median": 6336.5,
+     "q1": 5051.25,
+     "q3": 7584.75,
+     "mean": 6294.488
+    },
+    "platelet_count": {
+     "median": 188234.5,
+     "q1": 149667.5,
+     "q3": 231926.5,
+     "mean": 189970.505
+    },
+    "hemoglobin_g_dl": {
+     "median": 12.8,
+     "q1": 11.5,
+     "q3": 13.9,
+     "mean": 12.67
+    },
+    "neutrophil_percent": {
+     "median": 60.1,
+     "q1": 51.275,
+     "q3": 68.2,
+     "mean": 59.743
+    },
+    "lymphocyte_percent": {
+     "median": 30.8,
+     "q1": 24.6,
+     "q3": 37.3,
+     "mean": 30.97
+    },
+    "crp_mg_l": {
+     "median": 33.55,
+     "q1": 19.0,
+     "q3": 45.925,
+     "mean": 33.295
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.33,
+     "q1": 0.16,
+     "q3": 0.51,
+     "mean": 0.385
+    },
+    "alt_u_l": {
+     "median": 442.1,
+     "q1": 179.4,
+     "q3": 636.225,
+     "mean": 437.797
+    },
+    "ast_u_l": {
+     "median": 365.65,
+     "q1": 150.7,
+     "q3": 542.0,
+     "mean": 369.827
+    },
+    "bilirubin_mg_dl": {
+     "median": 4.885,
+     "q1": 2.448,
+     "q3": 7.203,
+     "mean": 5.019
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.026,
+     "not_done": 0.239
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.029,
+     "not_done": 0.266
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.033,
+     "not_done": 0.244
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.031,
+     "not_done": 0.233
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.027,
+     "not_done": 0.247
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.908,
+     "not_done": 0.212
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.929,
+     "not_done": 0.193
+    }
+   }
+  },
+  {
+   "name": "Malaria",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 34.1,
+     "q1": 22.75,
+     "q3": 47.225,
+     "mean": 35.051
+    },
+    "symptom_duration_days": {
+     "median": 6.4,
+     "q1": 4.1,
+     "q3": 8.5,
+     "mean": 6.736
+    },
+    "fever_duration_days": {
+     "median": 4.75,
+     "q1": 3.0,
+     "q3": 6.2,
+     "mean": 4.887
+    },
+    "recent_travel_exposure": {
+     "share": 0.524
+    },
+    "mosquito_exposure": {
+     "share": 0.623
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.159
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.274
+    },
+    "night_sweats_present": {
+     "share": 0.446
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.2
+    },
+    "temperature_c": {
+     "median": 39.07,
+     "q1": 38.598,
+     "q3": 39.55,
+     "mean": 39.037
+    },
+    "heart_rate_bpm": {
+     "median": 97.0,
+     "q1": 85.0,
+     "q3": 109.0,
+     "mean": 97.004
+    },
+    "oxygen_saturation_percent": {
+     "median": 97.1,
+     "q1": 96.1,
+     "q3": 98.1,
+     "mean": 97.108
+    },
+    "cough_duration_days": {
+     "median": 1.3,
+     "q1": 0.5,
+     "q3": 2.5,
+     "mean": 1.778
+    },
+    "breathlessness_score_0_10": {
+     "median": 2.1,
+     "q1": 0.9,
+     "q3": 3.225,
+     "mean": 2.178
+    },
+    "fatigue_score_0_10": {
+     "median": 7.7,
+     "q1": 6.5,
+     "q3": 8.9,
+     "mean": 7.619
+    },
+    "headache_score_0_10": {
+     "median": 7.4,
+     "q1": 5.8,
+     "q3": 8.7,
+     "mean": 7.156
+    },
+    "muscle_pain_score_0_10": {
+     "median": 6.1,
+     "q1": 4.8,
+     "q3": 7.6,
+     "mean": 6.125
+    },
+    "joint_pain_score_0_10": {
+     "median": 5.8,
+     "q1": 4.3,
+     "q3": 7.2,
+     "mean": 5.735
+    },
+    "nausea_score_0_10": {
+     "median": 5.8,
+     "q1": 4.2,
+     "q3": 7.3,
+     "mean": 5.742
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 4.8,
+     "q1": 3.4,
+     "q3": 6.4,
+     "mean": 4.861
+    },
+    "rash_present": {
+     "share": 0.176
+    },
+    "jaundice_present": {
+     "share": 0.352
+    },
+    "diarrhea_present": {
+     "share": 0.287
+    },
+    "wbc_count": {
+     "median": 5726.0,
+     "q1": 4360.25,
+     "q3": 7022.0,
+     "mean": 5679.26
+    },
+    "platelet_count": {
+     "median": 119985.0,
+     "q1": 87766.5,
+     "q3": 156965.0,
+     "mean": 123890.6
+    },
+    "hemoglobin_g_dl": {
+     "median": 10.8,
+     "q1": 9.5,
+     "q3": 12.425,
+     "mean": 10.901
+    },
+    "neutrophil_percent": {
+     "median": 62.1,
+     "q1": 54.075,
+     "q3": 70.0,
+     "mean": 61.969
+    },
+    "lymphocyte_percent": {
+     "median": 28.1,
+     "q1": 19.9,
+     "q3": 35.9,
+     "mean": 28.321
+    },
+    "crp_mg_l": {
+     "median": 51.0,
+     "q1": 36.0,
+     "q3": 69.125,
+     "mean": 52.001
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.99,
+     "q1": 0.52,
+     "q3": 1.58,
+     "mean": 1.081
+    },
+    "alt_u_l": {
+     "median": 79.15,
+     "q1": 53.25,
+     "q3": 105.2,
+     "mean": 94.073
+    },
+    "ast_u_l": {
+     "median": 85.85,
+     "q1": 55.45,
+     "q3": 116.225,
+     "mean": 102.761
+    },
+    "bilirubin_mg_dl": {
+     "median": 2.42,
+     "q1": 1.56,
+     "q3": 3.453,
+     "mean": 2.587
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.023,
+     "not_done": 0.244
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.918,
+     "not_done": 0.193
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.019,
+     "not_done": 0.261
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.026,
+     "not_done": 0.244
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.029,
+     "not_done": 0.234
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.023,
+     "not_done": 0.229
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.032,
+     "not_done": 0.229
+    }
+   }
+  },
+  {
+   "name": "No Target Pattern Detected",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 34.85,
+     "q1": 23.0,
+     "q3": 46.9,
+     "mean": 35.24
+    },
+    "symptom_duration_days": {
+     "median": 2.7,
+     "q1": 1.1,
+     "q3": 5.8,
+     "mean": 4.099
+    },
+    "fever_duration_days": {
+     "median": 0.0,
+     "q1": 0.0,
+     "q3": 2.0,
+     "mean": 1.308
+    },
+    "recent_travel_exposure": {
+     "share": 0.234
+    },
+    "mosquito_exposure": {
+     "share": 0.269
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.234
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.219
+    },
+    "night_sweats_present": {
+     "share": 0.134
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.12
+    },
+    "temperature_c": {
+     "median": 37.06,
+     "q1": 36.69,
+     "q3": 37.49,
+     "mean": 37.179
+    },
+    "heart_rate_bpm": {
+     "median": 78.0,
+     "q1": 68.75,
+     "q3": 86.0,
+     "mean": 78.196
+    },
+    "oxygen_saturation_percent": {
+     "median": 98.2,
+     "q1": 97.3,
+     "q3": 99.0,
+     "mean": 97.96
+    },
+    "cough_duration_days": {
+     "median": 1.1,
+     "q1": 0.4,
+     "q3": 2.3,
+     "mean": 1.707
+    },
+    "breathlessness_score_0_10": {
+     "median": 1.4,
+     "q1": 0.375,
+     "q3": 2.5,
+     "mean": 1.638
+    },
+    "fatigue_score_0_10": {
+     "median": 3.5,
+     "q1": 2.0,
+     "q3": 5.325,
+     "mean": 3.789
+    },
+    "headache_score_0_10": {
+     "median": 3.3,
+     "q1": 2.0,
+     "q3": 4.8,
+     "mean": 3.568
+    },
+    "muscle_pain_score_0_10": {
+     "median": 2.8,
+     "q1": 1.3,
+     "q3": 4.225,
+     "mean": 3.029
+    },
+    "joint_pain_score_0_10": {
+     "median": 2.4,
+     "q1": 1.175,
+     "q3": 3.8,
+     "mean": 2.686
+    },
+    "nausea_score_0_10": {
+     "median": 1.95,
+     "q1": 0.9,
+     "q3": 3.3,
+     "mean": 2.358
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 1.7,
+     "q1": 0.6,
+     "q3": 2.9,
+     "mean": 2.02
+    },
+    "rash_present": {
+     "share": 0.095
+    },
+    "jaundice_present": {
+     "share": 0.051
+    },
+    "diarrhea_present": {
+     "share": 0.174
+    },
+    "wbc_count": {
+     "median": 6567.0,
+     "q1": 5385.75,
+     "q3": 7772.75,
+     "mean": 6615.436
+    },
+    "platelet_count": {
+     "median": 246756.5,
+     "q1": 206309.0,
+     "q3": 289190.25,
+     "mean": 242927.154
+    },
+    "hemoglobin_g_dl": {
+     "median": 13.6,
+     "q1": 12.575,
+     "q3": 14.5,
+     "mean": 13.53
+    },
+    "neutrophil_percent": {
+     "median": 61.8,
+     "q1": 56.0,
+     "q3": 68.525,
+     "mean": 62.013
+    },
+    "lymphocyte_percent": {
+     "median": 30.3,
+     "q1": 24.9,
+     "q3": 35.4,
+     "mean": 30.327
+    },
+    "crp_mg_l": {
+     "median": 5.5,
+     "q1": 2.7,
+     "q3": 9.0,
+     "mean": 10.944
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.1,
+     "q1": 0.06,
+     "q3": 0.15,
+     "mean": 0.173
+    },
+    "alt_u_l": {
+     "median": 31.0,
+     "q1": 23.05,
+     "q3": 39.3,
+     "mean": 35.836
+    },
+    "ast_u_l": {
+     "median": 32.1,
+     "q1": 25.275,
+     "q3": 40.4,
+     "mean": 37.671
+    },
+    "bilirubin_mg_dl": {
+     "median": 0.83,
+     "q1": 0.6,
+     "q3": 1.06,
+     "mean": 0.867
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.023,
+     "not_done": 0.234
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.036,
+     "not_done": 0.239
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.023,
+     "not_done": 0.23
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.034,
+     "not_done": 0.254
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.029,
+     "not_done": 0.26
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.027,
+     "not_done": 0.25
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.029,
+     "not_done": 0.264
+    }
+   }
+  },
+  {
+   "name": "Tuberculosis",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 34.75,
+     "q1": 23.575,
+     "q3": 47.325,
+     "mean": 35.537
+    },
+    "symptom_duration_days": {
+     "median": 24.5,
+     "q1": 15.8,
+     "q3": 31.4,
+     "mean": 23.249
+    },
+    "fever_duration_days": {
+     "median": 13.9,
+     "q1": 7.1,
+     "q3": 19.725,
+     "mean": 13.825
+    },
+    "recent_travel_exposure": {
+     "share": 0.383
+    },
+    "mosquito_exposure": {
+     "share": 0.234
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.535
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.206
+    },
+    "night_sweats_present": {
+     "share": 0.641
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.631
+    },
+    "temperature_c": {
+     "median": 38.07,
+     "q1": 37.61,
+     "q3": 38.57,
+     "mean": 38.086
+    },
+    "heart_rate_bpm": {
+     "median": 87.0,
+     "q1": 78.0,
+     "q3": 98.0,
+     "mean": 88.035
+    },
+    "oxygen_saturation_percent": {
+     "median": 94.9,
+     "q1": 92.9,
+     "q3": 96.925,
+     "mean": 94.816
+    },
+    "cough_duration_days": {
+     "median": 19.95,
+     "q1": 12.1,
+     "q3": 26.025,
+     "mean": 19.366
+    },
+    "breathlessness_score_0_10": {
+     "median": 5.0,
+     "q1": 2.9,
+     "q3": 6.5,
+     "mean": 4.755
+    },
+    "fatigue_score_0_10": {
+     "median": 7.4,
+     "q1": 6.1,
+     "q3": 8.4,
+     "mean": 7.092
+    },
+    "headache_score_0_10": {
+     "median": 4.2,
+     "q1": 2.5,
+     "q3": 5.8,
+     "mean": 4.257
+    },
+    "muscle_pain_score_0_10": {
+     "median": 4.5,
+     "q1": 3.0,
+     "q3": 6.1,
+     "mean": 4.531
+    },
+    "joint_pain_score_0_10": {
+     "median": 4.0,
+     "q1": 2.5,
+     "q3": 5.325,
+     "mean": 3.954
+    },
+    "nausea_score_0_10": {
+     "median": 3.6,
+     "q1": 1.9,
+     "q3": 5.3,
+     "mean": 3.695
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 2.9,
+     "q1": 1.6,
+     "q3": 4.4,
+     "mean": 3.025
+    },
+    "rash_present": {
+     "share": 0.077
+    },
+    "jaundice_present": {
+     "share": 0.086
+    },
+    "diarrhea_present": {
+     "share": 0.186
+    },
+    "wbc_count": {
+     "median": 8168.5,
+     "q1": 6475.5,
+     "q3": 9861.0,
+     "mean": 8252.67
+    },
+    "platelet_count": {
+     "median": 270611.0,
+     "q1": 221759.75,
+     "q3": 328499.0,
+     "mean": 274118.963
+    },
+    "hemoglobin_g_dl": {
+     "median": 11.6,
+     "q1": 10.5,
+     "q3": 12.8,
+     "mean": 11.677
+    },
+    "neutrophil_percent": {
+     "median": 66.75,
+     "q1": 58.8,
+     "q3": 74.225,
+     "mean": 66.605
+    },
+    "lymphocyte_percent": {
+     "median": 23.95,
+     "q1": 16.775,
+     "q3": 31.1,
+     "mean": 24.136
+    },
+    "crp_mg_l": {
+     "median": 45.85,
+     "q1": 29.6,
+     "q3": 64.9,
+     "mean": 47.483
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.46,
+     "q1": 0.21,
+     "q3": 0.67,
+     "mean": 0.471
+    },
+    "alt_u_l": {
+     "median": 39.55,
+     "q1": 26.275,
+     "q3": 53.625,
+     "mean": 41.271
+    },
+    "ast_u_l": {
+     "median": 44.0,
+     "q1": 28.175,
+     "q3": 59.9,
+     "mean": 45.739
+    },
+    "bilirubin_mg_dl": {
+     "median": 0.97,
+     "q1": 0.66,
+     "q3": 1.333,
+     "mean": 1.005
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.023,
+     "not_done": 0.297
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.025,
+     "not_done": 0.258
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.026,
+     "not_done": 0.265
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.902,
+     "not_done": 0.175
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.04,
+     "not_done": 0.241
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.021,
+     "not_done": 0.27
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.021,
+     "not_done": 0.279
+    }
+   }
+  },
+  {
+   "name": "Typhoid Fever",
+   "n": 800,
+   "values": {
+    "age_years": {
+     "median": 35.3,
+     "q1": 22.925,
+     "q3": 47.55,
+     "mean": 35.194
+    },
+    "symptom_duration_days": {
+     "median": 11.5,
+     "q1": 8.2,
+     "q3": 15.025,
+     "mean": 11.548
+    },
+    "fever_duration_days": {
+     "median": 9.5,
+     "q1": 6.6,
+     "q3": 12.425,
+     "mean": 9.488
+    },
+    "recent_travel_exposure": {
+     "share": 0.454
+    },
+    "mosquito_exposure": {
+     "share": 0.374
+    },
+    "respiratory_contact_exposure": {
+     "share": 0.169
+    },
+    "contaminated_food_water_exposure": {
+     "share": 0.588
+    },
+    "night_sweats_present": {
+     "share": 0.166
+    },
+    "unintentional_weight_loss_present": {
+     "share": 0.126
+    },
+    "temperature_c": {
+     "median": 38.865,
+     "q1": 38.367,
+     "q3": 39.4,
+     "mean": 38.843
+    },
+    "heart_rate_bpm": {
+     "median": 86.0,
+     "q1": 78.0,
+     "q3": 96.0,
+     "mean": 86.686
+    },
+    "oxygen_saturation_percent": {
+     "median": 97.0,
+     "q1": 96.1,
+     "q3": 98.1,
+     "mean": 97.049
+    },
+    "cough_duration_days": {
+     "median": 1.9,
+     "q1": 0.7,
+     "q3": 3.5,
+     "mean": 2.6
+    },
+    "breathlessness_score_0_10": {
+     "median": 2.2,
+     "q1": 1.1,
+     "q3": 3.3,
+     "mean": 2.261
+    },
+    "fatigue_score_0_10": {
+     "median": 7.4,
+     "q1": 6.0,
+     "q3": 8.7,
+     "mean": 7.203
+    },
+    "headache_score_0_10": {
+     "median": 6.8,
+     "q1": 5.4,
+     "q3": 8.225,
+     "mean": 6.638
+    },
+    "muscle_pain_score_0_10": {
+     "median": 5.4,
+     "q1": 3.9,
+     "q3": 6.9,
+     "mean": 5.382
+    },
+    "joint_pain_score_0_10": {
+     "median": 5.1,
+     "q1": 3.575,
+     "q3": 6.5,
+     "mean": 5.026
+    },
+    "nausea_score_0_10": {
+     "median": 6.2,
+     "q1": 4.8,
+     "q3": 7.625,
+     "mean": 6.114
+    },
+    "abdominal_pain_score_0_10": {
+     "median": 6.5,
+     "q1": 5.1,
+     "q3": 7.9,
+     "mean": 6.354
+    },
+    "rash_present": {
+     "share": 0.25
+    },
+    "jaundice_present": {
+     "share": 0.15
+    },
+    "diarrhea_present": {
+     "share": 0.494
+    },
+    "wbc_count": {
+     "median": 5140.0,
+     "q1": 3985.75,
+     "q3": 6356.25,
+     "mean": 5233.915
+    },
+    "platelet_count": {
+     "median": 162889.0,
+     "q1": 120127.25,
+     "q3": 206048.0,
+     "mean": 164429.039
+    },
+    "hemoglobin_g_dl": {
+     "median": 12.3,
+     "q1": 11.0,
+     "q3": 13.4,
+     "mean": 12.213
+    },
+    "neutrophil_percent": {
+     "median": 64.4,
+     "q1": 56.4,
+     "q3": 71.75,
+     "mean": 64.382
+    },
+    "lymphocyte_percent": {
+     "median": 26.0,
+     "q1": 19.8,
+     "q3": 33.3,
+     "mean": 26.776
+    },
+    "crp_mg_l": {
+     "median": 58.05,
+     "q1": 38.175,
+     "q3": 75.9,
+     "mean": 57.271
+    },
+    "procalcitonin_ng_ml": {
+     "median": 0.79,
+     "q1": 0.39,
+     "q3": 1.21,
+     "mean": 0.843
+    },
+    "alt_u_l": {
+     "median": 73.65,
+     "q1": 48.9,
+     "q3": 100.75,
+     "mean": 76.274
+    },
+    "ast_u_l": {
+     "median": 87.2,
+     "q1": 55.2,
+     "q3": 113.325,
+     "mean": 86.268
+    },
+    "bilirubin_mg_dl": {
+     "median": 1.51,
+     "q1": 1.0,
+     "q3": 2.01,
+     "mean": 1.544
+    },
+    "dengue_ns1_result": {
+     "positive_if_done": 0.034,
+     "not_done": 0.274
+    },
+    "malaria_rapid_test_result": {
+     "positive_if_done": 0.03,
+     "not_done": 0.256
+    },
+    "typhoid_culture_result": {
+     "positive_if_done": 0.91,
+     "not_done": 0.169
+    },
+    "tb_molecular_test_result": {
+     "positive_if_done": 0.028,
+     "not_done": 0.247
+    },
+    "covid_pcr_result": {
+     "positive_if_done": 0.025,
+     "not_done": 0.244
+    },
+    "hepatitis_b_surface_antigen_result": {
+     "positive_if_done": 0.023,
+     "not_done": 0.254
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+     "positive_if_done": 0.017,
+     "not_done": 0.258
+    }
+   }
+  }
+ ]
+}

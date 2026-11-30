@@ -1,0 +1,1699 @@
+{
+  "track": "track_a",
+  "selected_model": "hist_gradient_boosting",
+  "total_test_samples": 1120,
+  "total_errors": 196,
+  "overall_error_rate": 0.175,
+  "per_class_errors": {
+    "COVID-19": {
+      "total_samples": 160,
+      "misclassified_count": 30,
+      "error_rate": 0.1875
+    },
+    "Dengue": {
+      "total_samples": 160,
+      "misclassified_count": 34,
+      "error_rate": 0.2125
+    },
+    "Hepatitis B": {
+      "total_samples": 160,
+      "misclassified_count": 27,
+      "error_rate": 0.1688
+    },
+    "Malaria": {
+      "total_samples": 160,
+      "misclassified_count": 39,
+      "error_rate": 0.2437
+    },
+    "No Target Pattern Detected": {
+      "total_samples": 160,
+      "misclassified_count": 17,
+      "error_rate": 0.1062
+    },
+    "Tuberculosis": {
+      "total_samples": 160,
+      "misclassified_count": 16,
+      "error_rate": 0.1
+    },
+    "Typhoid Fever": {
+      "total_samples": 160,
+      "misclassified_count": 33,
+      "error_rate": 0.2062
+    }
+  },
+  "frequent_confusions": [
+    {
+      "actual": "Hepatitis B",
+      "predicted": "No Target Pattern Detected",
+      "count": 16,
+      "description": "Simulated Hepatitis B cases confused as No Target Pattern Detected"
+    },
+    {
+      "actual": "Malaria",
+      "predicted": "Dengue",
+      "count": 16,
+      "description": "Simulated Malaria cases confused as Dengue"
+    },
+    {
+      "actual": "Malaria",
+      "predicted": "Typhoid Fever",
+      "count": 15,
+      "description": "Simulated Malaria cases confused as Typhoid Fever"
+    },
+    {
+      "actual": "Typhoid Fever",
+      "predicted": "Malaria",
+      "count": 15,
+      "description": "Simulated Typhoid Fever cases confused as Malaria"
+    },
+    {
+      "actual": "COVID-19",
+      "predicted": "No Target Pattern Detected",
+      "count": 14,
+      "description": "Simulated COVID-19 cases confused as No Target Pattern Detected"
+    },
+    {
+      "actual": "Dengue",
+      "predicted": "Malaria",
+      "count": 12,
+      "description": "Simulated Dengue cases confused as Malaria"
+    },
+    {
+      "actual": "Dengue",
+      "predicted": "No Target Pattern Detected",
+      "count": 12,
+      "description": "Simulated Dengue cases confused as No Target Pattern Detected"
+    },
+    {
+      "actual": "Typhoid Fever",
+      "predicted": "Dengue",
+      "count": 11,
+      "description": "Simulated Typhoid Fever cases confused as Dengue"
+    },
+    {
+      "actual": "Dengue",
+      "predicted": "Typhoid Fever",
+      "count": 10,
+      "description": "Simulated Dengue cases confused as Typhoid Fever"
+    },
+    {
+      "actual": "COVID-19",
+      "predicted": "Tuberculosis",
+      "count": 8,
+      "description": "Simulated COVID-19 cases confused as Tuberculosis"
+    },
+    {
+      "actual": "Hepatitis B",
+      "predicted": "Malaria",
+      "count": 8,
+      "description": "Simulated Hepatitis B cases confused as Malaria"
+    },
+    {
+      "actual": "Malaria",
+      "predicted": "Hepatitis B",
+      "count": 8,
+      "description": "Simulated Malaria cases confused as Hepatitis B"
+    },
+    {
+      "actual": "No Target Pattern Detected",
+      "predicted": "Dengue",
+      "count": 8,
+      "description": "Simulated No Target Pattern Detected cases confused as Dengue"
+    },
+    {
+      "actual": "Tuberculosis",
+      "predicted": "COVID-19",
+      "count": 8,
+      "description": "Simulated Tuberculosis cases confused as COVID-19"
+    },
+    {
+      "actual": "Tuberculosis",
+      "predicted": "No Target Pattern Detected",
+      "count": 8,
+      "description": "Simulated Tuberculosis cases confused as No Target Pattern Detected"
+    }
+  ],
+  "misclassified_samples": [
+    {
+      "test_index": 1,
+      "actual_pattern": "Tuberculosis",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.8206,
+      "probability_distribution": {
+        "COVID-19": 0.0177,
+        "Dengue": 0.096,
+        "Hepatitis B": 0.0234,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.8206,
+        "Tuberculosis": 0.0378,
+        "Typhoid Fever": 0.0043
+      },
+      "salient_features": {
+        "temperature_c": 36.75,
+        "fever_duration_days": 3.0,
+        "cough_duration_days": 2.4,
+        "wbc_count": 8517.0,
+        "platelet_count": 250339.0,
+        "hemoglobin_g_dl": 15.6,
+        "crp_mg_l": 12.2,
+        "alt_u_l": 13.0,
+        "bilirubin_mg_dl": 0.73
+      }
+    },
+    {
+      "test_index": 4,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9752,
+      "probability_distribution": {
+        "COVID-19": 0.013,
+        "Dengue": 0.0012,
+        "Hepatitis B": 0.0013,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.9752,
+        "Tuberculosis": 0.0038,
+        "Typhoid Fever": 0.0054
+      },
+      "salient_features": {
+        "temperature_c": 36.0,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 2.6,
+        "wbc_count": 9228.0,
+        "platelet_count": 279523.0,
+        "hemoglobin_g_dl": 14.2,
+        "crp_mg_l": 10.7,
+        "alt_u_l": 19.1,
+        "bilirubin_mg_dl": 0.93
+      }
+    },
+    {
+      "test_index": 6,
+      "actual_pattern": "Tuberculosis",
+      "predicted_pattern": "COVID-19",
+      "confidence": 0.9698,
+      "probability_distribution": {
+        "COVID-19": 0.9698,
+        "Dengue": 0.0033,
+        "Hepatitis B": 0.0002,
+        "Malaria": 0.0012,
+        "No Target Pattern Detected": 0.0231,
+        "Tuberculosis": 0.0011,
+        "Typhoid Fever": 0.0013
+      },
+      "salient_features": {
+        "temperature_c": 38.25,
+        "fever_duration_days": 2.2,
+        "cough_duration_days": 6.3,
+        "wbc_count": 8690.0,
+        "platelet_count": 267307.0,
+        "hemoglobin_g_dl": 12.8,
+        "crp_mg_l": 67.3,
+        "alt_u_l": 30.8,
+        "bilirubin_mg_dl": 0.3
+      }
+    },
+    {
+      "test_index": 15,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9897,
+      "probability_distribution": {
+        "COVID-19": 0.0045,
+        "Dengue": 0.0032,
+        "Hepatitis B": 0.0005,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.9897,
+        "Tuberculosis": 0.0015,
+        "Typhoid Fever": 0.0004
+      },
+      "salient_features": {
+        "temperature_c": 36.96,
+        "fever_duration_days": 1.0,
+        "cough_duration_days": 1.3,
+        "wbc_count": 5885.0,
+        "platelet_count": 208343.0,
+        "hemoglobin_g_dl": 15.4,
+        "crp_mg_l": 2.1,
+        "alt_u_l": 21.1,
+        "bilirubin_mg_dl": 0.7
+      }
+    },
+    {
+      "test_index": 16,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.5099,
+      "probability_distribution": {
+        "COVID-19": 0.0011,
+        "Dengue": 0.4645,
+        "Hepatitis B": 0.0001,
+        "Malaria": 0.0128,
+        "No Target Pattern Detected": 0.0115,
+        "Tuberculosis": 0.0001,
+        "Typhoid Fever": 0.5099
+      },
+      "salient_features": {
+        "temperature_c": 38.62,
+        "fever_duration_days": 8.0,
+        "cough_duration_days": 1.5,
+        "wbc_count": 3337.0,
+        "platelet_count": 84106.0,
+        "hemoglobin_g_dl": 13.0,
+        "crp_mg_l": 59.0,
+        "alt_u_l": 103.9,
+        "bilirubin_mg_dl": 0.76
+      }
+    },
+    {
+      "test_index": 17,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.6997,
+      "probability_distribution": {
+        "COVID-19": 0.1105,
+        "Dengue": 0.1524,
+        "Hepatitis B": 0.0003,
+        "Malaria": 0.0087,
+        "No Target Pattern Detected": 0.0269,
+        "Tuberculosis": 0.0015,
+        "Typhoid Fever": 0.6997
+      },
+      "salient_features": {
+        "temperature_c": 38.72,
+        "fever_duration_days": 8.9,
+        "cough_duration_days": 3.2,
+        "wbc_count": 4729.0,
+        "platelet_count": 188100.0,
+        "hemoglobin_g_dl": 11.9,
+        "crp_mg_l": 67.3,
+        "alt_u_l": 20.0,
+        "bilirubin_mg_dl": 0.4
+      }
+    },
+    {
+      "test_index": 18,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9798,
+      "probability_distribution": {
+        "COVID-19": 0.0003,
+        "Dengue": 0.0129,
+        "Hepatitis B": 0.0026,
+        "Malaria": 0.9798,
+        "No Target Pattern Detected": 0.0001,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0042
+      },
+      "salient_features": {
+        "temperature_c": 39.38,
+        "fever_duration_days": 5.1,
+        "cough_duration_days": 0.4,
+        "wbc_count": 6853.0,
+        "platelet_count": 83509.0,
+        "hemoglobin_g_dl": 7.4,
+        "crp_mg_l": 64.8,
+        "alt_u_l": 85.9,
+        "bilirubin_mg_dl": 1.17
+      }
+    },
+    {
+      "test_index": 20,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9814,
+      "probability_distribution": {
+        "COVID-19": 0.0004,
+        "Dengue": 0.0007,
+        "Hepatitis B": 0.0009,
+        "Malaria": 0.0,
+        "No Target Pattern Detected": 0.9814,
+        "Tuberculosis": 0.013,
+        "Typhoid Fever": 0.0035
+      },
+      "salient_features": {
+        "temperature_c": 37.4,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 0.3,
+        "wbc_count": 6801.0,
+        "platelet_count": 356977.0,
+        "hemoglobin_g_dl": 15.3,
+        "crp_mg_l": 6.5,
+        "alt_u_l": 16.5,
+        "bilirubin_mg_dl": 1.0
+      }
+    },
+    {
+      "test_index": 27,
+      "actual_pattern": "Tuberculosis",
+      "predicted_pattern": "COVID-19",
+      "confidence": 0.9894,
+      "probability_distribution": {
+        "COVID-19": 0.9894,
+        "Dengue": 0.0001,
+        "Hepatitis B": 0.0001,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.0038,
+        "Tuberculosis": 0.0035,
+        "Typhoid Fever": 0.003
+      },
+      "salient_features": {
+        "temperature_c": 37.74,
+        "fever_duration_days": 2.3,
+        "cough_duration_days": 8.4,
+        "wbc_count": 8924.0,
+        "platelet_count": 234619.0,
+        "hemoglobin_g_dl": 12.7,
+        "crp_mg_l": 76.3,
+        "alt_u_l": 37.0,
+        "bilirubin_mg_dl": 0.57
+      }
+    },
+    {
+      "test_index": 35,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Hepatitis B",
+      "confidence": 0.9994,
+      "probability_distribution": {
+        "COVID-19": 0.0,
+        "Dengue": 0.0001,
+        "Hepatitis B": 0.9994,
+        "Malaria": 0.0005,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0
+      },
+      "salient_features": {
+        "temperature_c": 37.1,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 2.0,
+        "wbc_count": 7398.0,
+        "platelet_count": 170146.0,
+        "hemoglobin_g_dl": 10.4,
+        "crp_mg_l": 23.7,
+        "alt_u_l": 309.4,
+        "bilirubin_mg_dl": 5.77
+      }
+    },
+    {
+      "test_index": 60,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9755,
+      "probability_distribution": {
+        "COVID-19": 0.0026,
+        "Dengue": 0.0004,
+        "Hepatitis B": 0.0034,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.9755,
+        "Tuberculosis": 0.0124,
+        "Typhoid Fever": 0.0057
+      },
+      "salient_features": {
+        "temperature_c": 36.72,
+        "fever_duration_days": 1.0,
+        "cough_duration_days": 3.9,
+        "wbc_count": 8388.0,
+        "platelet_count": 306734.0,
+        "hemoglobin_g_dl": 11.0,
+        "crp_mg_l": 4.3,
+        "alt_u_l": 35.4,
+        "bilirubin_mg_dl": 0.93
+      }
+    },
+    {
+      "test_index": 62,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.7817,
+      "probability_distribution": {
+        "COVID-19": 0.1452,
+        "Dengue": 0.7817,
+        "Hepatitis B": 0.0051,
+        "Malaria": 0.0153,
+        "No Target Pattern Detected": 0.0168,
+        "Tuberculosis": 0.0004,
+        "Typhoid Fever": 0.0355
+      },
+      "salient_features": {
+        "temperature_c": 39.29,
+        "fever_duration_days": 5.0,
+        "cough_duration_days": 7.6,
+        "wbc_count": 3390.0,
+        "platelet_count": 60598.0,
+        "hemoglobin_g_dl": 11.6,
+        "crp_mg_l": 39.0,
+        "alt_u_l": 226.0,
+        "bilirubin_mg_dl": 0.4
+      }
+    },
+    {
+      "test_index": 64,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.8538,
+      "probability_distribution": {
+        "COVID-19": 0.0283,
+        "Dengue": 0.0118,
+        "Hepatitis B": 0.0001,
+        "Malaria": 0.0947,
+        "No Target Pattern Detected": 0.0112,
+        "Tuberculosis": 0.0001,
+        "Typhoid Fever": 0.8538
+      },
+      "salient_features": {
+        "temperature_c": 38.39,
+        "fever_duration_days": 8.6,
+        "cough_duration_days": 4.2,
+        "wbc_count": 4190.0,
+        "platelet_count": 204705.0,
+        "hemoglobin_g_dl": 12.1,
+        "crp_mg_l": 85.3,
+        "alt_u_l": 167.4,
+        "bilirubin_mg_dl": 0.4
+      }
+    },
+    {
+      "test_index": 68,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9968,
+      "probability_distribution": {
+        "COVID-19": 0.0001,
+        "Dengue": 0.0016,
+        "Hepatitis B": 0.0003,
+        "Malaria": 0.0,
+        "No Target Pattern Detected": 0.9968,
+        "Tuberculosis": 0.0008,
+        "Typhoid Fever": 0.0004
+      },
+      "salient_features": {
+        "temperature_c": 37.49,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 0.5,
+        "wbc_count": 7239.0,
+        "platelet_count": 380845.0,
+        "hemoglobin_g_dl": 13.7,
+        "crp_mg_l": 1.1,
+        "alt_u_l": 34.9,
+        "bilirubin_mg_dl": 0.82
+      }
+    },
+    {
+      "test_index": 69,
+      "actual_pattern": "Tuberculosis",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9368,
+      "probability_distribution": {
+        "COVID-19": 0.0217,
+        "Dengue": 0.0013,
+        "Hepatitis B": 0.0266,
+        "Malaria": 0.0006,
+        "No Target Pattern Detected": 0.9368,
+        "Tuberculosis": 0.0036,
+        "Typhoid Fever": 0.0094
+      },
+      "salient_features": {
+        "temperature_c": 36.58,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 1.6,
+        "wbc_count": 5893.0,
+        "platelet_count": 256869.0,
+        "hemoglobin_g_dl": 15.3,
+        "crp_mg_l": 7.1,
+        "alt_u_l": 28.2,
+        "bilirubin_mg_dl": 0.59
+      }
+    },
+    {
+      "test_index": 72,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.8486,
+      "probability_distribution": {
+        "COVID-19": 0.0633,
+        "Dengue": 0.0602,
+        "Hepatitis B": 0.0099,
+        "Malaria": 0.001,
+        "No Target Pattern Detected": 0.8486,
+        "Tuberculosis": 0.0083,
+        "Typhoid Fever": 0.0087
+      },
+      "salient_features": {
+        "temperature_c": 37.62,
+        "fever_duration_days": 1.0,
+        "cough_duration_days": 2.8,
+        "wbc_count": 6740.0,
+        "platelet_count": 268269.0,
+        "hemoglobin_g_dl": 14.5,
+        "crp_mg_l": 0.3,
+        "alt_u_l": 26.1,
+        "bilirubin_mg_dl": 1.19
+      }
+    },
+    {
+      "test_index": 75,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Hepatitis B",
+      "confidence": 0.9744,
+      "probability_distribution": {
+        "COVID-19": 0.0001,
+        "Dengue": 0.0006,
+        "Hepatitis B": 0.9744,
+        "Malaria": 0.0245,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0004
+      },
+      "salient_features": {
+        "temperature_c": 37.07,
+        "fever_duration_days": 5.1,
+        "cough_duration_days": 0.2,
+        "wbc_count": 8950.0,
+        "platelet_count": 117080.0,
+        "hemoglobin_g_dl": 12.2,
+        "crp_mg_l": 75.7,
+        "alt_u_l": 449.2,
+        "bilirubin_mg_dl": 9.83
+      }
+    },
+    {
+      "test_index": 78,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9411,
+      "probability_distribution": {
+        "COVID-19": 0.005,
+        "Dengue": 0.0089,
+        "Hepatitis B": 0.0032,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.9411,
+        "Tuberculosis": 0.0029,
+        "Typhoid Fever": 0.0387
+      },
+      "salient_features": {
+        "temperature_c": 37.24,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 1.8,
+        "wbc_count": 6299.0,
+        "platelet_count": 162050.0,
+        "hemoglobin_g_dl": 13.8,
+        "crp_mg_l": 6.1,
+        "alt_u_l": 29.7,
+        "bilirubin_mg_dl": 0.72
+      }
+    },
+    {
+      "test_index": 86,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.987,
+      "probability_distribution": {
+        "COVID-19": 0.0014,
+        "Dengue": 0.004,
+        "Hepatitis B": 0.0032,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.987,
+        "Tuberculosis": 0.0025,
+        "Typhoid Fever": 0.0018
+      },
+      "salient_features": {
+        "temperature_c": 37.67,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 1.9,
+        "wbc_count": 4016.0,
+        "platelet_count": 202079.0,
+        "hemoglobin_g_dl": 14.3,
+        "crp_mg_l": 7.5,
+        "alt_u_l": 32.8,
+        "bilirubin_mg_dl": 1.34
+      }
+    },
+    {
+      "test_index": 90,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9821,
+      "probability_distribution": {
+        "COVID-19": 0.0002,
+        "Dengue": 0.0109,
+        "Hepatitis B": 0.0018,
+        "Malaria": 0.9821,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0048
+      },
+      "salient_features": {
+        "temperature_c": 39.7,
+        "fever_duration_days": 4.6,
+        "cough_duration_days": 0.8,
+        "wbc_count": 3987.0,
+        "platelet_count": 101120.0,
+        "hemoglobin_g_dl": 10.5,
+        "crp_mg_l": 104.9,
+        "alt_u_l": 43.5,
+        "bilirubin_mg_dl": 2.91
+      }
+    },
+    {
+      "test_index": 91,
+      "actual_pattern": "Tuberculosis",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9699,
+      "probability_distribution": {
+        "COVID-19": 0.0007,
+        "Dengue": 0.0106,
+        "Hepatitis B": 0.0021,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.9699,
+        "Tuberculosis": 0.0018,
+        "Typhoid Fever": 0.0148
+      },
+      "salient_features": {
+        "temperature_c": 37.21,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 0.7,
+        "wbc_count": 6823.0,
+        "platelet_count": 252963.0,
+        "hemoglobin_g_dl": 14.0,
+        "crp_mg_l": 10.9,
+        "alt_u_l": 38.9,
+        "bilirubin_mg_dl": 1.0
+      }
+    },
+    {
+      "test_index": 94,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Hepatitis B",
+      "confidence": 0.9997,
+      "probability_distribution": {
+        "COVID-19": 0.0,
+        "Dengue": 0.0,
+        "Hepatitis B": 0.9997,
+        "Malaria": 0.0003,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0
+      },
+      "salient_features": {
+        "temperature_c": 38.25,
+        "fever_duration_days": 1.2,
+        "cough_duration_days": 0.4,
+        "wbc_count": 4943.0,
+        "platelet_count": 231698.0,
+        "hemoglobin_g_dl": 12.8,
+        "crp_mg_l": 27.9,
+        "alt_u_l": 836.0,
+        "bilirubin_mg_dl": 5.02
+      }
+    },
+    {
+      "test_index": 97,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.4881,
+      "probability_distribution": {
+        "COVID-19": 0.0555,
+        "Dengue": 0.285,
+        "Hepatitis B": 0.0058,
+        "Malaria": 0.4881,
+        "No Target Pattern Detected": 0.0048,
+        "Tuberculosis": 0.0013,
+        "Typhoid Fever": 0.1594
+      },
+      "salient_features": {
+        "temperature_c": 38.76,
+        "fever_duration_days": 5.5,
+        "cough_duration_days": 3.7,
+        "wbc_count": 2285.0,
+        "platelet_count": 94758.0,
+        "hemoglobin_g_dl": 18.2,
+        "crp_mg_l": 78.5,
+        "alt_u_l": 140.2,
+        "bilirubin_mg_dl": 1.58
+      }
+    },
+    {
+      "test_index": 100,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9679,
+      "probability_distribution": {
+        "COVID-19": 0.0041,
+        "Dengue": 0.0123,
+        "Hepatitis B": 0.0033,
+        "Malaria": 0.0015,
+        "No Target Pattern Detected": 0.9679,
+        "Tuberculosis": 0.0087,
+        "Typhoid Fever": 0.0023
+      },
+      "salient_features": {
+        "temperature_c": 37.6,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 1.6,
+        "wbc_count": 5095.0,
+        "platelet_count": 204833.0,
+        "hemoglobin_g_dl": 12.9,
+        "crp_mg_l": 3.1,
+        "alt_u_l": 29.4,
+        "bilirubin_mg_dl": 1.19
+      }
+    },
+    {
+      "test_index": 107,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.4127,
+      "probability_distribution": {
+        "COVID-19": 0.0385,
+        "Dengue": 0.4068,
+        "Hepatitis B": 0.0073,
+        "Malaria": 0.4127,
+        "No Target Pattern Detected": 0.016,
+        "Tuberculosis": 0.0002,
+        "Typhoid Fever": 0.1186
+      },
+      "salient_features": {
+        "temperature_c": 40.18,
+        "fever_duration_days": 4.1,
+        "cough_duration_days": 2.7,
+        "wbc_count": 2636.0,
+        "platelet_count": 127734.0,
+        "hemoglobin_g_dl": 15.1,
+        "crp_mg_l": 74.6,
+        "alt_u_l": 88.0,
+        "bilirubin_mg_dl": 1.32
+      }
+    },
+    {
+      "test_index": 122,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.9605,
+      "probability_distribution": {
+        "COVID-19": 0.0041,
+        "Dengue": 0.9605,
+        "Hepatitis B": 0.0003,
+        "Malaria": 0.003,
+        "No Target Pattern Detected": 0.0043,
+        "Tuberculosis": 0.0001,
+        "Typhoid Fever": 0.0278
+      },
+      "salient_features": {
+        "temperature_c": 39.26,
+        "fever_duration_days": 8.4,
+        "cough_duration_days": 4.4,
+        "wbc_count": 2589.0,
+        "platelet_count": 116036.0,
+        "hemoglobin_g_dl": 12.0,
+        "crp_mg_l": 5.0,
+        "alt_u_l": 133.1,
+        "bilirubin_mg_dl": 0.9
+      }
+    },
+    {
+      "test_index": 127,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.5439,
+      "probability_distribution": {
+        "COVID-19": 0.0037,
+        "Dengue": 0.5439,
+        "Hepatitis B": 0.0006,
+        "Malaria": 0.4242,
+        "No Target Pattern Detected": 0.0074,
+        "Tuberculosis": 0.0003,
+        "Typhoid Fever": 0.02
+      },
+      "salient_features": {
+        "temperature_c": 39.49,
+        "fever_duration_days": 4.3,
+        "cough_duration_days": 0.5,
+        "wbc_count": 5089.0,
+        "platelet_count": 68031.0,
+        "hemoglobin_g_dl": 12.5,
+        "crp_mg_l": 67.3,
+        "alt_u_l": 27.7,
+        "bilirubin_mg_dl": 0.69
+      }
+    },
+    {
+      "test_index": 130,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.5072,
+      "probability_distribution": {
+        "COVID-19": 0.0083,
+        "Dengue": 0.0046,
+        "Hepatitis B": 0.002,
+        "Malaria": 0.5072,
+        "No Target Pattern Detected": 0.0006,
+        "Tuberculosis": 0.0003,
+        "Typhoid Fever": 0.4771
+      },
+      "salient_features": {
+        "temperature_c": 37.64,
+        "fever_duration_days": 7.0,
+        "cough_duration_days": 4.8,
+        "wbc_count": 3716.0,
+        "platelet_count": 162322.0,
+        "hemoglobin_g_dl": 8.5,
+        "crp_mg_l": 90.9,
+        "alt_u_l": 119.7,
+        "bilirubin_mg_dl": 1.54
+      }
+    },
+    {
+      "test_index": 143,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9817,
+      "probability_distribution": {
+        "COVID-19": 0.0026,
+        "Dengue": 0.002,
+        "Hepatitis B": 0.0039,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.9817,
+        "Tuberculosis": 0.0065,
+        "Typhoid Fever": 0.0031
+      },
+      "salient_features": {
+        "temperature_c": 37.36,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 4.8,
+        "wbc_count": 6112.0,
+        "platelet_count": 241687.0,
+        "hemoglobin_g_dl": 10.6,
+        "crp_mg_l": 11.0,
+        "alt_u_l": 20.5,
+        "bilirubin_mg_dl": 0.87
+      }
+    },
+    {
+      "test_index": 148,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Hepatitis B",
+      "confidence": 0.9985,
+      "probability_distribution": {
+        "COVID-19": 0.0,
+        "Dengue": 0.0,
+        "Hepatitis B": 0.9985,
+        "Malaria": 0.0014,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0
+      },
+      "salient_features": {
+        "temperature_c": 36.69,
+        "fever_duration_days": 8.5,
+        "cough_duration_days": 2.1,
+        "wbc_count": 7944.0,
+        "platelet_count": 143858.0,
+        "hemoglobin_g_dl": 13.5,
+        "crp_mg_l": 39.5,
+        "alt_u_l": 544.3,
+        "bilirubin_mg_dl": 3.56
+      }
+    },
+    {
+      "test_index": 156,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.6811,
+      "probability_distribution": {
+        "COVID-19": 0.0624,
+        "Dengue": 0.6811,
+        "Hepatitis B": 0.0261,
+        "Malaria": 0.1449,
+        "No Target Pattern Detected": 0.0171,
+        "Tuberculosis": 0.003,
+        "Typhoid Fever": 0.0655
+      },
+      "salient_features": {
+        "temperature_c": 39.42,
+        "fever_duration_days": 6.0,
+        "cough_duration_days": 5.0,
+        "wbc_count": 6936.0,
+        "platelet_count": 89764.0,
+        "hemoglobin_g_dl": 12.4,
+        "crp_mg_l": 12.2,
+        "alt_u_l": 120.1,
+        "bilirubin_mg_dl": 2.39
+      }
+    },
+    {
+      "test_index": 169,
+      "actual_pattern": "Tuberculosis",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9889,
+      "probability_distribution": {
+        "COVID-19": 0.0014,
+        "Dengue": 0.0057,
+        "Hepatitis B": 0.0008,
+        "Malaria": 0.0,
+        "No Target Pattern Detected": 0.9889,
+        "Tuberculosis": 0.001,
+        "Typhoid Fever": 0.0022
+      },
+      "salient_features": {
+        "temperature_c": 36.0,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 1.2,
+        "wbc_count": 3833.0,
+        "platelet_count": 178645.0,
+        "hemoglobin_g_dl": 15.7,
+        "crp_mg_l": 2.7,
+        "alt_u_l": 22.9,
+        "bilirubin_mg_dl": 0.54
+      }
+    },
+    {
+      "test_index": 198,
+      "actual_pattern": "No Target Pattern Detected",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.8763,
+      "probability_distribution": {
+        "COVID-19": 0.0019,
+        "Dengue": 0.0074,
+        "Hepatitis B": 0.0003,
+        "Malaria": 0.0428,
+        "No Target Pattern Detected": 0.0696,
+        "Tuberculosis": 0.0017,
+        "Typhoid Fever": 0.8763
+      },
+      "salient_features": {
+        "temperature_c": 38.28,
+        "fever_duration_days": 16.3,
+        "cough_duration_days": 2.6,
+        "wbc_count": 4130.0,
+        "platelet_count": 164731.0,
+        "hemoglobin_g_dl": 15.6,
+        "crp_mg_l": 88.6,
+        "alt_u_l": 73.5,
+        "bilirubin_mg_dl": 2.35
+      }
+    },
+    {
+      "test_index": 202,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.9828,
+      "probability_distribution": {
+        "COVID-19": 0.0016,
+        "Dengue": 0.0018,
+        "Hepatitis B": 0.0,
+        "Malaria": 0.0105,
+        "No Target Pattern Detected": 0.0024,
+        "Tuberculosis": 0.0009,
+        "Typhoid Fever": 0.9828
+      },
+      "salient_features": {
+        "temperature_c": 39.38,
+        "fever_duration_days": 10.8,
+        "cough_duration_days": 4.2,
+        "wbc_count": 8741.0,
+        "platelet_count": 182650.0,
+        "hemoglobin_g_dl": 10.7,
+        "crp_mg_l": 101.7,
+        "alt_u_l": 79.6,
+        "bilirubin_mg_dl": 0.8
+      }
+    },
+    {
+      "test_index": 203,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.4993,
+      "probability_distribution": {
+        "COVID-19": 0.2549,
+        "Dengue": 0.0768,
+        "Hepatitis B": 0.0072,
+        "Malaria": 0.4993,
+        "No Target Pattern Detected": 0.0187,
+        "Tuberculosis": 0.0057,
+        "Typhoid Fever": 0.1373
+      },
+      "salient_features": {
+        "temperature_c": 39.23,
+        "fever_duration_days": 3.2,
+        "cough_duration_days": 6.1,
+        "wbc_count": 4086.0,
+        "platelet_count": 127444.0,
+        "hemoglobin_g_dl": 15.5,
+        "crp_mg_l": 67.1,
+        "alt_u_l": 67.5,
+        "bilirubin_mg_dl": 1.52
+      }
+    },
+    {
+      "test_index": 206,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.4538,
+      "probability_distribution": {
+        "COVID-19": 0.0024,
+        "Dengue": 0.0321,
+        "Hepatitis B": 0.3317,
+        "Malaria": 0.1529,
+        "No Target Pattern Detected": 0.0268,
+        "Tuberculosis": 0.0002,
+        "Typhoid Fever": 0.4538
+      },
+      "salient_features": {
+        "temperature_c": 38.0,
+        "fever_duration_days": 3.5,
+        "cough_duration_days": 0.6,
+        "wbc_count": 3627.0,
+        "platelet_count": 202439.0,
+        "hemoglobin_g_dl": 8.8,
+        "crp_mg_l": 59.2,
+        "alt_u_l": 99.1,
+        "bilirubin_mg_dl": 1.2
+      }
+    },
+    {
+      "test_index": 213,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Typhoid Fever",
+      "confidence": 0.6446,
+      "probability_distribution": {
+        "COVID-19": 0.0006,
+        "Dengue": 0.3354,
+        "Hepatitis B": 0.0016,
+        "Malaria": 0.0159,
+        "No Target Pattern Detected": 0.0019,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.6446
+      },
+      "salient_features": {
+        "temperature_c": 37.81,
+        "fever_duration_days": 7.6,
+        "cough_duration_days": 0.3,
+        "wbc_count": 8970.0,
+        "platelet_count": 90267.0,
+        "hemoglobin_g_dl": 12.8,
+        "crp_mg_l": 23.5,
+        "alt_u_l": 99.6,
+        "bilirubin_mg_dl": 2.62
+      }
+    },
+    {
+      "test_index": 221,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9873,
+      "probability_distribution": {
+        "COVID-19": 0.0001,
+        "Dengue": 0.0076,
+        "Hepatitis B": 0.0028,
+        "Malaria": 0.9873,
+        "No Target Pattern Detected": 0.0001,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0022
+      },
+      "salient_features": {
+        "temperature_c": 38.35,
+        "fever_duration_days": 6.3,
+        "cough_duration_days": 0.2,
+        "wbc_count": 6276.0,
+        "platelet_count": 160242.0,
+        "hemoglobin_g_dl": 9.5,
+        "crp_mg_l": 26.6,
+        "alt_u_l": 76.4,
+        "bilirubin_mg_dl": 3.27
+      }
+    },
+    {
+      "test_index": 226,
+      "actual_pattern": "No Target Pattern Detected",
+      "predicted_pattern": "COVID-19",
+      "confidence": 0.427,
+      "probability_distribution": {
+        "COVID-19": 0.427,
+        "Dengue": 0.3924,
+        "Hepatitis B": 0.0236,
+        "Malaria": 0.0452,
+        "No Target Pattern Detected": 0.0723,
+        "Tuberculosis": 0.0006,
+        "Typhoid Fever": 0.0389
+      },
+      "salient_features": {
+        "temperature_c": 39.16,
+        "fever_duration_days": 2.9,
+        "cough_duration_days": 0.4,
+        "wbc_count": 4422.0,
+        "platelet_count": 206120.0,
+        "hemoglobin_g_dl": 12.7,
+        "crp_mg_l": 5.0,
+        "alt_u_l": 129.9,
+        "bilirubin_mg_dl": 0.63
+      }
+    },
+    {
+      "test_index": 231,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.7236,
+      "probability_distribution": {
+        "COVID-19": 0.0007,
+        "Dengue": 0.0929,
+        "Hepatitis B": 0.0028,
+        "Malaria": 0.7236,
+        "No Target Pattern Detected": 0.003,
+        "Tuberculosis": 0.0001,
+        "Typhoid Fever": 0.1769
+      },
+      "salient_features": {
+        "temperature_c": 38.39,
+        "fever_duration_days": 4.0,
+        "cough_duration_days": 0.1,
+        "wbc_count": 5195.0,
+        "platelet_count": 135584.0,
+        "hemoglobin_g_dl": 11.4,
+        "crp_mg_l": 62.1,
+        "alt_u_l": 116.0,
+        "bilirubin_mg_dl": 0.6
+      }
+    },
+    {
+      "test_index": 232,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.7521,
+      "probability_distribution": {
+        "COVID-19": 0.0006,
+        "Dengue": 0.7521,
+        "Hepatitis B": 0.0244,
+        "Malaria": 0.2207,
+        "No Target Pattern Detected": 0.0011,
+        "Tuberculosis": 0.0001,
+        "Typhoid Fever": 0.0009
+      },
+      "salient_features": {
+        "temperature_c": 38.48,
+        "fever_duration_days": 2.3,
+        "cough_duration_days": 1.5,
+        "wbc_count": 1600.0,
+        "platelet_count": 52417.0,
+        "hemoglobin_g_dl": 13.0,
+        "crp_mg_l": 37.2,
+        "alt_u_l": 112.6,
+        "bilirubin_mg_dl": 3.2
+      }
+    },
+    {
+      "test_index": 247,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9767,
+      "probability_distribution": {
+        "COVID-19": 0.0032,
+        "Dengue": 0.008,
+        "Hepatitis B": 0.0023,
+        "Malaria": 0.0014,
+        "No Target Pattern Detected": 0.9767,
+        "Tuberculosis": 0.002,
+        "Typhoid Fever": 0.0064
+      },
+      "salient_features": {
+        "temperature_c": 37.24,
+        "fever_duration_days": 3.0,
+        "cough_duration_days": 0.0,
+        "wbc_count": 9028.0,
+        "platelet_count": 209585.0,
+        "hemoglobin_g_dl": 17.0,
+        "crp_mg_l": 6.5,
+        "alt_u_l": 44.5,
+        "bilirubin_mg_dl": 1.41
+      }
+    },
+    {
+      "test_index": 258,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.497,
+      "probability_distribution": {
+        "COVID-19": 0.0803,
+        "Dengue": 0.497,
+        "Hepatitis B": 0.0008,
+        "Malaria": 0.0175,
+        "No Target Pattern Detected": 0.0787,
+        "Tuberculosis": 0.0003,
+        "Typhoid Fever": 0.3254
+      },
+      "salient_features": {
+        "temperature_c": 37.97,
+        "fever_duration_days": 8.0,
+        "cough_duration_days": 2.1,
+        "wbc_count": 5115.0,
+        "platelet_count": 168824.0,
+        "hemoglobin_g_dl": 12.6,
+        "crp_mg_l": 73.7,
+        "alt_u_l": 154.1,
+        "bilirubin_mg_dl": 1.46
+      }
+    },
+    {
+      "test_index": 259,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9464,
+      "probability_distribution": {
+        "COVID-19": 0.0082,
+        "Dengue": 0.0017,
+        "Hepatitis B": 0.0325,
+        "Malaria": 0.0013,
+        "No Target Pattern Detected": 0.9464,
+        "Tuberculosis": 0.0034,
+        "Typhoid Fever": 0.0064
+      },
+      "salient_features": {
+        "temperature_c": 37.31,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 0.2,
+        "wbc_count": 4877.0,
+        "platelet_count": 258821.0,
+        "hemoglobin_g_dl": 14.5,
+        "crp_mg_l": 12.2,
+        "alt_u_l": 20.9,
+        "bilirubin_mg_dl": 1.08
+      }
+    },
+    {
+      "test_index": 268,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9994,
+      "probability_distribution": {
+        "COVID-19": 0.0,
+        "Dengue": 0.0001,
+        "Hepatitis B": 0.0,
+        "Malaria": 0.9994,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0004
+      },
+      "salient_features": {
+        "temperature_c": 39.22,
+        "fever_duration_days": 1.9,
+        "cough_duration_days": 1.2,
+        "wbc_count": 7055.0,
+        "platelet_count": 112744.0,
+        "hemoglobin_g_dl": 7.7,
+        "crp_mg_l": 75.9,
+        "alt_u_l": 89.1,
+        "bilirubin_mg_dl": 0.6
+      }
+    },
+    {
+      "test_index": 269,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.6969,
+      "probability_distribution": {
+        "COVID-19": 0.0001,
+        "Dengue": 0.1437,
+        "Hepatitis B": 0.0091,
+        "Malaria": 0.6969,
+        "No Target Pattern Detected": 0.0014,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.1487
+      },
+      "salient_features": {
+        "temperature_c": 39.11,
+        "fever_duration_days": 1.3,
+        "cough_duration_days": 0.4,
+        "wbc_count": 5560.0,
+        "platelet_count": 113186.0,
+        "hemoglobin_g_dl": 10.8,
+        "crp_mg_l": 51.9,
+        "alt_u_l": 49.7,
+        "bilirubin_mg_dl": 1.59
+      }
+    },
+    {
+      "test_index": 279,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9341,
+      "probability_distribution": {
+        "COVID-19": 0.0016,
+        "Dengue": 0.0434,
+        "Hepatitis B": 0.0056,
+        "Malaria": 0.9341,
+        "No Target Pattern Detected": 0.0016,
+        "Tuberculosis": 0.0004,
+        "Typhoid Fever": 0.0133
+      },
+      "salient_features": {
+        "temperature_c": 37.64,
+        "fever_duration_days": 10.0,
+        "cough_duration_days": 1.7,
+        "wbc_count": 5479.0,
+        "platelet_count": 79553.0,
+        "hemoglobin_g_dl": 13.0,
+        "crp_mg_l": 77.5,
+        "alt_u_l": 113.8,
+        "bilirubin_mg_dl": 3.35
+      }
+    },
+    {
+      "test_index": 281,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.9585,
+      "probability_distribution": {
+        "COVID-19": 0.0045,
+        "Dengue": 0.9585,
+        "Hepatitis B": 0.0024,
+        "Malaria": 0.0084,
+        "No Target Pattern Detected": 0.0154,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0108
+      },
+      "salient_features": {
+        "temperature_c": 39.59,
+        "fever_duration_days": 3.5,
+        "cough_duration_days": 0.0,
+        "wbc_count": 3861.0,
+        "platelet_count": 130660.0,
+        "hemoglobin_g_dl": 16.0,
+        "crp_mg_l": 49.0,
+        "alt_u_l": 46.4,
+        "bilirubin_mg_dl": 1.5
+      }
+    },
+    {
+      "test_index": 283,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9804,
+      "probability_distribution": {
+        "COVID-19": 0.0092,
+        "Dengue": 0.0034,
+        "Hepatitis B": 0.0021,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.9804,
+        "Tuberculosis": 0.0018,
+        "Typhoid Fever": 0.0028
+      },
+      "salient_features": {
+        "temperature_c": 37.0,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 0.4,
+        "wbc_count": 6875.0,
+        "platelet_count": 262833.0,
+        "hemoglobin_g_dl": 11.3,
+        "crp_mg_l": 0.6,
+        "alt_u_l": 26.9,
+        "bilirubin_mg_dl": 0.63
+      }
+    },
+    {
+      "test_index": 293,
+      "actual_pattern": "Hepatitis B",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9716,
+      "probability_distribution": {
+        "COVID-19": 0.0043,
+        "Dengue": 0.0062,
+        "Hepatitis B": 0.0008,
+        "Malaria": 0.9716,
+        "No Target Pattern Detected": 0.0037,
+        "Tuberculosis": 0.0001,
+        "Typhoid Fever": 0.0133
+      },
+      "salient_features": {
+        "temperature_c": 39.16,
+        "fever_duration_days": 9.9,
+        "cough_duration_days": 1.7,
+        "wbc_count": 3904.0,
+        "platelet_count": 101927.0,
+        "hemoglobin_g_dl": 6.6,
+        "crp_mg_l": 35.6,
+        "alt_u_l": 39.3,
+        "bilirubin_mg_dl": 1.99
+      }
+    },
+    {
+      "test_index": 310,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9855,
+      "probability_distribution": {
+        "COVID-19": 0.0006,
+        "Dengue": 0.0069,
+        "Hepatitis B": 0.0021,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.9855,
+        "Tuberculosis": 0.0018,
+        "Typhoid Fever": 0.003
+      },
+      "salient_features": {
+        "temperature_c": 37.19,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 0.8,
+        "wbc_count": 7444.0,
+        "platelet_count": 350725.0,
+        "hemoglobin_g_dl": 13.3,
+        "crp_mg_l": 0.2,
+        "alt_u_l": 42.0,
+        "bilirubin_mg_dl": 1.19
+      }
+    },
+    {
+      "test_index": 311,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9957,
+      "probability_distribution": {
+        "COVID-19": 0.0005,
+        "Dengue": 0.0022,
+        "Hepatitis B": 0.0007,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.9957,
+        "Tuberculosis": 0.0005,
+        "Typhoid Fever": 0.0002
+      },
+      "salient_features": {
+        "temperature_c": 36.89,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 0.0,
+        "wbc_count": 9861.0,
+        "platelet_count": 271747.0,
+        "hemoglobin_g_dl": 14.3,
+        "crp_mg_l": 3.4,
+        "alt_u_l": 24.8,
+        "bilirubin_mg_dl": 0.25
+      }
+    },
+    {
+      "test_index": 320,
+      "actual_pattern": "Malaria",
+      "predicted_pattern": "Hepatitis B",
+      "confidence": 0.999,
+      "probability_distribution": {
+        "COVID-19": 0.0,
+        "Dengue": 0.0,
+        "Hepatitis B": 0.999,
+        "Malaria": 0.001,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0
+      },
+      "salient_features": {
+        "temperature_c": 37.63,
+        "fever_duration_days": 7.8,
+        "cough_duration_days": 1.0,
+        "wbc_count": 7688.0,
+        "platelet_count": 222446.0,
+        "hemoglobin_g_dl": 15.2,
+        "crp_mg_l": 30.8,
+        "alt_u_l": 587.9,
+        "bilirubin_mg_dl": 5.39
+      }
+    },
+    {
+      "test_index": 322,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9364,
+      "probability_distribution": {
+        "COVID-19": 0.0025,
+        "Dengue": 0.002,
+        "Hepatitis B": 0.0038,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.9364,
+        "Tuberculosis": 0.0492,
+        "Typhoid Fever": 0.0059
+      },
+      "salient_features": {
+        "temperature_c": 36.82,
+        "fever_duration_days": 0.0,
+        "cough_duration_days": 3.5,
+        "wbc_count": 10403.0,
+        "platelet_count": 291693.0,
+        "hemoglobin_g_dl": 10.5,
+        "crp_mg_l": 3.7,
+        "alt_u_l": 28.6,
+        "bilirubin_mg_dl": 0.71
+      }
+    },
+    {
+      "test_index": 323,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.5782,
+      "probability_distribution": {
+        "COVID-19": 0.0204,
+        "Dengue": 0.0544,
+        "Hepatitis B": 0.1152,
+        "Malaria": 0.5782,
+        "No Target Pattern Detected": 0.0195,
+        "Tuberculosis": 0.0007,
+        "Typhoid Fever": 0.2115
+      },
+      "salient_features": {
+        "temperature_c": 40.45,
+        "fever_duration_days": 4.7,
+        "cough_duration_days": 0.7,
+        "wbc_count": 3521.0,
+        "platelet_count": 205485.0,
+        "hemoglobin_g_dl": 9.4,
+        "crp_mg_l": 28.5,
+        "alt_u_l": 82.7,
+        "bilirubin_mg_dl": 1.27
+      }
+    },
+    {
+      "test_index": 335,
+      "actual_pattern": "No Target Pattern Detected",
+      "predicted_pattern": "Dengue",
+      "confidence": 0.9551,
+      "probability_distribution": {
+        "COVID-19": 0.0003,
+        "Dengue": 0.9551,
+        "Hepatitis B": 0.0001,
+        "Malaria": 0.0057,
+        "No Target Pattern Detected": 0.0028,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.036
+      },
+      "salient_features": {
+        "temperature_c": 39.01,
+        "fever_duration_days": 11.4,
+        "cough_duration_days": 2.8,
+        "wbc_count": 5195.0,
+        "platelet_count": 69506.0,
+        "hemoglobin_g_dl": 12.6,
+        "crp_mg_l": 30.1,
+        "alt_u_l": 121.0,
+        "bilirubin_mg_dl": 1.74
+      }
+    },
+    {
+      "test_index": 341,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9347,
+      "probability_distribution": {
+        "COVID-19": 0.0107,
+        "Dengue": 0.0098,
+        "Hepatitis B": 0.0113,
+        "Malaria": 0.0004,
+        "No Target Pattern Detected": 0.9347,
+        "Tuberculosis": 0.012,
+        "Typhoid Fever": 0.0211
+      },
+      "salient_features": {
+        "temperature_c": 36.49,
+        "fever_duration_days": 2.0,
+        "cough_duration_days": 0.3,
+        "wbc_count": 5556.0,
+        "platelet_count": 260099.0,
+        "hemoglobin_g_dl": 10.5,
+        "crp_mg_l": 0.3,
+        "alt_u_l": 11.7,
+        "bilirubin_mg_dl": 1.06
+      }
+    },
+    {
+      "test_index": 346,
+      "actual_pattern": "Dengue",
+      "predicted_pattern": "No Target Pattern Detected",
+      "confidence": 0.9761,
+      "probability_distribution": {
+        "COVID-19": 0.0064,
+        "Dengue": 0.0029,
+        "Hepatitis B": 0.0033,
+        "Malaria": 0.0001,
+        "No Target Pattern Detected": 0.9761,
+        "Tuberculosis": 0.0072,
+        "Typhoid Fever": 0.0039
+      },
+      "salient_features": {
+        "temperature_c": 37.14,
+        "fever_duration_days": 1.0,
+        "cough_duration_days": 3.3,
+        "wbc_count": 4494.0,
+        "platelet_count": 294715.0,
+        "hemoglobin_g_dl": 14.8,
+        "crp_mg_l": 9.4,
+        "alt_u_l": 10.0,
+        "bilirubin_mg_dl": 0.86
+      }
+    },
+    {
+      "test_index": 356,
+      "actual_pattern": "COVID-19",
+      "predicted_pattern": "Tuberculosis",
+      "confidence": 0.9969,
+      "probability_distribution": {
+        "COVID-19": 0.0024,
+        "Dengue": 0.0,
+        "Hepatitis B": 0.0002,
+        "Malaria": 0.0002,
+        "No Target Pattern Detected": 0.0001,
+        "Tuberculosis": 0.9969,
+        "Typhoid Fever": 0.0001
+      },
+      "salient_features": {
+        "temperature_c": 36.8,
+        "fever_duration_days": 35.3,
+        "cough_duration_days": 6.3,
+        "wbc_count": 8252.0,
+        "platelet_count": 262979.0,
+        "hemoglobin_g_dl": 9.1,
+        "crp_mg_l": 49.1,
+        "alt_u_l": 55.4,
+        "bilirubin_mg_dl": 0.54
+      }
+    },
+    {
+      "test_index": 362,
+      "actual_pattern": "Typhoid Fever",
+      "predicted_pattern": "Malaria",
+      "confidence": 0.9883,
+      "probability_distribution": {
+        "COVID-19": 0.0,
+        "Dengue": 0.0012,
+        "Hepatitis B": 0.0098,
+        "Malaria": 0.9883,
+        "No Target Pattern Detected": 0.0,
+        "Tuberculosis": 0.0,
+        "Typhoid Fever": 0.0006
+      },
+      "salient_features": {
+        "temperature_c": 38.77,
+        "fever_duration_days": 5.4,
+        "cough_duration_days": 2.1,
+        "wbc_count": 5349.0,
+        "platelet_count": 122233.0,
+        "hemoglobin_g_dl": 11.1,
+        "crp_mg_l": 63.0,
+        "alt_u_l": 18.0,
+        "bilirubin_mg_dl": 3.63
+      }
+    }
+  ],
+  "disclaimer": "All analyzed errors represent synthetic test records from the educational benchmark. These metrics measure statistical boundary overlaps in simulated data, not clinical diagnostic mistakes."
+}

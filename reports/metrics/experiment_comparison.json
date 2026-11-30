@@ -1,0 +1,93 @@
+{
+  "experiment_title": "MediLens AI Track A (Symptom/Lab) vs Track B (With Diagnostic Tests)",
+  "track_a_summary": {
+    "feature_count": 33,
+    "description": "General demographic, exposure, symptom, vitals, CBC, and biochemistry features without disease-specific test shortcuts.",
+    "selected_model": "Hist Gradient Boosting",
+    "test_accuracy": 0.825,
+    "macro_f1": 0.8265,
+    "roc_auc": 0.9424
+  },
+  "track_b_summary": {
+    "feature_count": 40,
+    "description": "General features plus 7 simulated disease-specific rapid antigen / PCR / serological diagnostic tests (-1/0/1 encoded).",
+    "selected_model": "Hist Gradient Boosting",
+    "test_accuracy": 0.9,
+    "macro_f1": 0.9004,
+    "roc_auc": 0.9914
+  },
+  "performance_delta": {
+    "accuracy_gain": 0.075,
+    "macro_f1_gain": 0.0739,
+    "roc_auc_gain": 0.049
+  },
+  "leakage_and_shortcut_analysis": "Track B demonstrates a substantial lift across all non-trivial classifiers because synthetic diagnostic-test fields (e.g., Dengue NS1, Malaria RDT, COVID PCR) function as direct surrogate indicators of the target label. While clinically tests are intended to confirm disease, in synthetic benchmarks including them alongside general symptoms creates target leakage if the goal is to evaluate symptom-based early triaging. Track A provides the genuine scientific baseline for learning infectious disease patterns from clinical presentations.",
+  "per_model_comparison": [
+    {
+      "model_id": "dummy",
+      "model_name": "Dummy Baseline",
+      "track_a_accuracy": 0.1545,
+      "track_b_accuracy": 0.1545,
+      "track_a_macro_f1": 0.1541,
+      "track_b_macro_f1": 0.1541,
+      "macro_f1_gain": 0.0,
+      "track_a_roc_auc": 0.5068,
+      "track_b_roc_auc": 0.5068
+    },
+    {
+      "model_id": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "track_a_accuracy": 0.8187,
+      "track_b_accuracy": 0.8429,
+      "track_a_macro_f1": 0.8198,
+      "track_b_macro_f1": 0.8429,
+      "macro_f1_gain": 0.0231,
+      "track_a_roc_auc": 0.9462,
+      "track_b_roc_auc": 0.975
+    },
+    {
+      "model_id": "decision_tree",
+      "model_name": "Decision Tree",
+      "track_a_accuracy": 0.7161,
+      "track_b_accuracy": 0.8375,
+      "track_a_macro_f1": 0.7182,
+      "track_b_macro_f1": 0.8386,
+      "macro_f1_gain": 0.1204,
+      "track_a_roc_auc": 0.8946,
+      "track_b_roc_auc": 0.9602
+    },
+    {
+      "model_id": "random_forest",
+      "model_name": "Random Forest",
+      "track_a_accuracy": 0.8232,
+      "track_b_accuracy": 0.9036,
+      "track_a_macro_f1": 0.8245,
+      "track_b_macro_f1": 0.9041,
+      "macro_f1_gain": 0.0796,
+      "track_a_roc_auc": 0.9419,
+      "track_b_roc_auc": 0.9904
+    },
+    {
+      "model_id": "extra_trees",
+      "model_name": "Extra Trees",
+      "track_a_accuracy": 0.8179,
+      "track_b_accuracy": 0.8973,
+      "track_a_macro_f1": 0.819,
+      "track_b_macro_f1": 0.8982,
+      "macro_f1_gain": 0.0792,
+      "track_a_roc_auc": 0.9418,
+      "track_b_roc_auc": 0.9898
+    },
+    {
+      "model_id": "hist_gradient_boosting",
+      "model_name": "Hist Gradient Boosting",
+      "track_a_accuracy": 0.825,
+      "track_b_accuracy": 0.9,
+      "track_a_macro_f1": 0.8265,
+      "track_b_macro_f1": 0.9004,
+      "macro_f1_gain": 0.0739,
+      "track_a_roc_auc": 0.9424,
+      "track_b_roc_auc": 0.9914
+    }
+  ]
+}

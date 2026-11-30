@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "dataset_version": "1.0.0-synthetic",
+    "seed": 42,
+    "track_a_features_count": 33,
+    "track_b_features_count": 40,
+    "total_classes": 7,
+    "classes": [
+      "Dengue",
+      "Malaria",
+      "Typhoid Fever",
+      "Tuberculosis",
+      "COVID-19",
+      "Hepatitis B",
+      "No Target Pattern Detected"
+    ],
+    "disclaimer": "Artificially generated data for educational pattern classification research. Not clinical diagnostic rules."
+  },
+  "features": {
+    "age_years": {
+      "type": "float",
+      "min": 1.0,
+      "max": 90.0,
+      "unit": "years",
+      "group": "Demographic & Exposure",
+      "description": "Simulated age in years"
+    },
+    "symptom_duration_days": {
+      "type": "float",
+      "min": 1.0,
+      "max": 60.0,
+      "unit": "days",
+      "group": "Demographic & Exposure",
+      "description": "Duration of present symptoms in days"
+    },
+    "fever_duration_days": {
+      "type": "float",
+      "min": 0.0,
+      "max": 45.0,
+      "unit": "days",
+      "group": "Demographic & Exposure",
+      "description": "Number of days with fever"
+    },
+    "recent_travel_exposure": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Demographic & Exposure",
+      "description": "Simulated travel to endemic zone indicator"
+    },
+    "mosquito_exposure": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Demographic & Exposure",
+      "description": "Simulated recent mosquito bite/exposure indicator"
+    },
+    "respiratory_contact_exposure": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Demographic & Exposure",
+      "description": "Close contact with symptomatic respiratory case"
+    },
+    "contaminated_food_water_exposure": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Demographic & Exposure",
+      "description": "Simulated consumption of unhygienic/street food or untreated water"
+    },
+    "night_sweats_present": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Demographic & Exposure",
+      "description": "Simulated drenching nocturnal sweats indicator"
+    },
+    "unintentional_weight_loss_present": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Demographic & Exposure",
+      "description": "Simulated involuntary loss of >5% body weight"
+    },
+    "temperature_c": {
+      "type": "float",
+      "min": 35.5,
+      "max": 41.5,
+      "unit": "\u00b0C",
+      "group": "Symptoms & Vitals",
+      "description": "Measured body temperature in Celsius"
+    },
+    "heart_rate_bpm": {
+      "type": "float",
+      "min": 45.0,
+      "max": 160.0,
+      "unit": "bpm",
+      "group": "Symptoms & Vitals",
+      "description": "Resting heart rate in beats per minute"
+    },
+    "oxygen_saturation_percent": {
+      "type": "float",
+      "min": 75.0,
+      "max": 100.0,
+      "unit": "%",
+      "group": "Symptoms & Vitals",
+      "description": "Peripheral capillary blood oxygen saturation (SpO2)"
+    },
+    "cough_duration_days": {
+      "type": "float",
+      "min": 0.0,
+      "max": 60.0,
+      "unit": "days",
+      "group": "Symptoms & Vitals",
+      "description": "Duration of persistent cough in days"
+    },
+    "breathlessness_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Simulated dyspnea severity score"
+    },
+    "fatigue_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Fatigue and generalized malaise severity score"
+    },
+    "headache_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Cephalea / headache severity score"
+    },
+    "muscle_pain_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Myalgia / muscle pain severity score"
+    },
+    "joint_pain_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Arthralgia / joint pain severity score"
+    },
+    "nausea_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Nausea severity score"
+    },
+    "abdominal_pain_score_0_10": {
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0,
+      "unit": "scale 0-10",
+      "group": "Symptoms & Vitals",
+      "description": "Abdominal pain severity score"
+    },
+    "rash_present": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Symptoms & Vitals",
+      "description": "Erythematous, petechial or maculopapular rash indicator"
+    },
+    "jaundice_present": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Symptoms & Vitals",
+      "description": "Scleral icterus or skin jaundice indicator"
+    },
+    "diarrhea_present": {
+      "type": "binary",
+      "min": 0,
+      "max": 1,
+      "unit": "0/1",
+      "group": "Symptoms & Vitals",
+      "description": "Loose or watery bowel movements indicator"
+    },
+    "wbc_count": {
+      "type": "float",
+      "min": 1500.0,
+      "max": 28000.0,
+      "unit": "cells/\u00b5L",
+      "group": "CBC & Inflammation",
+      "description": "Total White Blood Cell Count"
+    },
+    "platelet_count": {
+      "type": "float",
+      "min": 15000.0,
+      "max": 550000.0,
+      "unit": "/\u00b5L",
+      "group": "CBC & Inflammation",
+      "description": "Total Platelet Count"
+    },
+    "hemoglobin_g_dl": {
+      "type": "float",
+      "min": 6.0,
+      "max": 18.5,
+      "unit": "g/dL",
+      "group": "CBC & Inflammation",
+      "description": "Hemoglobin concentration"
+    },
+    "neutrophil_percent": {
+      "type": "float",
+      "min": 15.0,
+      "max": 95.0,
+      "unit": "%",
+      "group": "CBC & Inflammation",
+      "description": "Differential neutrophil percentage"
+    },
+    "lymphocyte_percent": {
+      "type": "float",
+      "min": 5.0,
+      "max": 75.0,
+      "unit": "%",
+      "group": "CBC & Inflammation",
+      "description": "Differential lymphocyte percentage"
+    },
+    "crp_mg_l": {
+      "type": "float",
+      "min": 0.1,
+      "max": 250.0,
+      "unit": "mg/L",
+      "group": "CBC & Inflammation",
+      "description": "Serum C-Reactive Protein inflammatory marker"
+    },
+    "procalcitonin_ng_ml": {
+      "type": "float",
+      "min": 0.01,
+      "max": 25.0,
+      "unit": "ng/mL",
+      "group": "CBC & Inflammation",
+      "description": "Serum procalcitonin biomarker"
+    },
+    "alt_u_l": {
+      "type": "float",
+      "min": 5.0,
+      "max": 1600.0,
+      "unit": "U/L",
+      "group": "Liver Biochemistry",
+      "description": "Alanine Aminotransferase (ALT/SGPT)"
+    },
+    "ast_u_l": {
+      "type": "float",
+      "min": 5.0,
+      "max": 1500.0,
+      "unit": "U/L",
+      "group": "Liver Biochemistry",
+      "description": "Aspartate Aminotransferase (AST/SGOT)"
+    },
+    "bilirubin_mg_dl": {
+      "type": "float",
+      "min": 0.1,
+      "max": 25.0,
+      "unit": "mg/dL",
+      "group": "Liver Biochemistry",
+      "description": "Total serum bilirubin"
+    },
+    "dengue_ns1_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated Dengue NS1 Rapid Antigen Test (-1=not performed, 0=neg, 1=pos)"
+    },
+    "malaria_rapid_test_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated Malaria Pan/Pf Rapid Diagnostic Test (-1=not performed, 0=neg, 1=pos)"
+    },
+    "typhoid_culture_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated Blood/Stool Culture for Salmonella enterica (-1=not performed, 0=neg, 1=pos)"
+    },
+    "tb_molecular_test_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated Sputum Nucleic Acid Amplification / NAAT (-1=not performed, 0=neg, 1=pos)"
+    },
+    "covid_pcr_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated SARS-CoV-2 RT-PCR Test (-1=not performed, 0=neg, 1=pos)"
+    },
+    "hepatitis_b_surface_antigen_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated Hepatitis B Surface Antigen (HBsAg) Immunoassay (-1=not performed, 0=neg, 1=pos)"
+    },
+    "hepatitis_b_anti_hbc_igm_result": {
+      "type": "categorical_test",
+      "min": -1,
+      "max": 1,
+      "unit": "code (-1/0/1)",
+      "group": "Diagnostic Tests",
+      "description": "Simulated Hepatitis B Core IgM Antibody (Anti-HBc IgM) (-1=not performed, 0=neg, 1=pos)"
+    }
+  },
+  "track_a_features": [
+    "age_years",
+    "symptom_duration_days",
+    "fever_duration_days",
+    "recent_travel_exposure",
+    "mosquito_exposure",
+    "respiratory_contact_exposure",
+    "contaminated_food_water_exposure",
+    "night_sweats_present",
+    "unintentional_weight_loss_present",
+    "temperature_c",
+    "heart_rate_bpm",
+    "oxygen_saturation_percent",
+    "cough_duration_days",
+    "breathlessness_score_0_10",
+    "fatigue_score_0_10",
+    "headache_score_0_10",
+    "muscle_pain_score_0_10",
+    "joint_pain_score_0_10",
+    "nausea_score_0_10",
+    "abdominal_pain_score_0_10",
+    "rash_present",
+    "jaundice_present",
+    "diarrhea_present",
+    "wbc_count",
+    "platelet_count",
+    "hemoglobin_g_dl",
+    "neutrophil_percent",
+    "lymphocyte_percent",
+    "crp_mg_l",
+    "procalcitonin_ng_ml",
+    "alt_u_l",
+    "ast_u_l",
+    "bilirubin_mg_dl"
+  ],
+  "track_b_features": [
+    "age_years",
+    "symptom_duration_days",
+    "fever_duration_days",
+    "recent_travel_exposure",
+    "mosquito_exposure",
+    "respiratory_contact_exposure",
+    "contaminated_food_water_exposure",
+    "night_sweats_present",
+    "unintentional_weight_loss_present",
+    "temperature_c",
+    "heart_rate_bpm",
+    "oxygen_saturation_percent",
+    "cough_duration_days",
+    "breathlessness_score_0_10",
+    "fatigue_score_0_10",
+    "headache_score_0_10",
+    "muscle_pain_score_0_10",
+    "joint_pain_score_0_10",
+    "nausea_score_0_10",
+    "abdominal_pain_score_0_10",
+    "rash_present",
+    "jaundice_present",
+    "diarrhea_present",
+    "wbc_count",
+    "platelet_count",
+    "hemoglobin_g_dl",
+    "neutrophil_percent",
+    "lymphocyte_percent",
+    "crp_mg_l",
+    "procalcitonin_ng_ml",
+    "alt_u_l",
+    "ast_u_l",
+    "bilirubin_mg_dl",
+    "dengue_ns1_result",
+    "malaria_rapid_test_result",
+    "typhoid_culture_result",
+    "tb_molecular_test_result",
+    "covid_pcr_result",
+    "hepatitis_b_surface_antigen_result",
+    "hepatitis_b_anti_hbc_igm_result"
+  ]
+}
