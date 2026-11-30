@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediLens AI – wireframes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* Low-fidelity on purpose: greys only, boxes for content, pen notes for intent. */
+  :root { --paper:#fbfbf8; --line:#9a9a96; --soft:#dcdcd7; --fill:#ececE8; --ink:#2b2b2b; --pen:#c0392b; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#e9e9e4; color:var(--ink); font:15px/1.45 'Atkinson Hyperlegible', system-ui, sans-serif; padding:24px 16px 64px; }
+  header.top { max-width:1240px; margin:0 auto 18px; display:flex; flex-wrap:wrap; gap:8px 24px; align-items:baseline; }
+  header.top h1 { font-size:18px; }
+  header.top p { color:#666; font-size:13px; }
+  .tabs { max-width:1240px; margin:0 auto 14px; display:flex; flex-wrap:wrap; gap:6px; }
+  .tabs button { font:inherit; font-size:13px; padding:4px 10px; background:var(--paper); border:1px solid var(--line); cursor:pointer; }
+  .tabs button[aria-pressed=true] { background:var(--ink); color:#fff; border-color:var(--ink); }
+
+  .sheet { max-width:1240px; margin:0 auto; background:var(--paper); border:1px solid var(--line); display:grid; grid-template-columns:200px minmax(0,1fr) 230px; min-height:760px; }
+  .rail { border-right:1px dashed var(--line); padding:18px 14px; display:flex; flex-direction:column; gap:14px; }
+  .word { font-weight:700; font-size:20px; }
+  .rail ol { list-style:none; display:grid; gap:4px; font-size:13px; }
+  .rail li { padding:3px 6px; cursor:pointer; }
+  .rail li.on { background:var(--fill); outline:1px solid var(--line); }
+  .ab { display:grid; grid-template-columns:1fr 1fr; border:1px solid var(--line); font-size:12px; text-align:center; }
+  .ab span { padding:6px 0; } .ab span:first-child { background:var(--fill); border-right:1px solid var(--line); }
+  .rail .foot { margin-top:auto; font-size:11px; color:#777; }
+
+  main { padding:22px 26px; display:flex; flex-direction:column; gap:14px; }
+  .margin { border-left:1px dashed var(--line); padding:22px 16px; display:flex; flex-direction:column; gap:18px; }
+  .sec { font-size:12px; color:#777; letter-spacing:.06em; }
+  h2 { font-size:28px; line-height:1.15; }
+  .lede { height:34px; background:repeating-linear-gradient(transparent 0 12px, var(--soft) 12px 14px); max-width:70%; }
+  .box { border:1px solid var(--line); background:var(--fill); position:relative; display:flex; align-items:center; justify-content:center; color:#777; font-size:12px; min-height:60px; padding:8px; text-align:center; }
+  .box.x { background:linear-gradient(to top right, transparent calc(50% - .5px), var(--soft) 50%, transparent calc(50% + .5px)), linear-gradient(to bottom right, transparent calc(50% - .5px), var(--soft) 50%, transparent calc(50% + .5px)), var(--paper); }
+  .row { display:grid; gap:12px; }
+  .c2 { grid-template-columns:1fr 1fr; } .c3 { grid-template-columns:repeat(3,1fr); } .c21 { grid-template-columns:2fr 1fr; } .c12 { grid-template-columns:1fr 1.4fr; }
+  .lines { display:grid; gap:7px; padding:4px 0; }
+  .lines i { display:block; height:7px; background:var(--soft); }
+  .lines i:nth-child(3n) { width:82%; } .lines i:nth-child(4n) { width:64%; }
+  .table { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); }
+  .table div { display:grid; grid-template-columns:2fr repeat(4,1fr); gap:8px; padding:6px 4px; border-bottom:1px solid var(--soft); font-size:12px; color:#777; }
+  .table div:first-child { color:var(--ink); font-weight:700; border-bottom:1px solid var(--ink); }
+  .num { font-size:30px; font-weight:700; } .cap { font-size:12px; color:#777; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; } .chips span { border:1px solid var(--line); padding:3px 8px; font-size:12px; }
+  .chips span.on { background:var(--ink); color:#fff; }
+  .hot { cursor:pointer; outline:2px dashed transparent; } .hot:hover { outline-color:var(--pen); }
+
+  .pen { font-family:'Kalam', cursive; color:var(--pen); font-size:15px; line-height:1.25; position:relative; padding-left:14px; }
+  .pen::before { content:'→'; position:absolute; left:0; }
+  .pen b { font-weight:700; }
+  .scribble { font-family:'Kalam', cursive; color:var(--pen); font-size:13px; position:absolute; right:-6px; top:-10px; background:var(--paper); padding:0 4px; transform:rotate(-2deg); }
+
+  .screen { display:none; } .screen.on { display:contents; }
+  .legend { max-width:1240px; margin:14px auto 0; font-size:12px; color:#666; display:flex; gap:18px; flex-wrap:wrap; }
+  .legend span::before { content:''; display:inline-block; width:12px; height:12px; margin-right:6px; vertical-align:-2px; border:1px solid var(--line); background:var(--fill); }
+  .legend span.x::before { background:var(--paper); }
+  .legend span.p::before { border:0; background:none; content:'→'; color:var(--pen); font-family:Kalam; }
+
+  @media (max-width: 900px) {
+    .sheet { grid-template-columns:1fr; } .rail { border-right:0; border-bottom:1px dashed var(--line); }
+    .rail ol { grid-template-columns:repeat(2,1fr); } .margin { border-left:0; border-top:1px dashed var(--line); }
+    .c2,.c3,.c21,.c12 { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>MediLens AI · wireframes, round 1</h1>
+  <p>Low fidelity. Grey boxes are content areas, crossed boxes are charts, red notes are design intent. Click the index on the left or the tabs below.</p>
+</header>
+
+<nav class="tabs" id="tabs"></nav>
+
+<div class="sheet">
+  <aside class="rail">
+    <div class="word">MediLens AI</div>
+    <div class="cap">A study of seven presentations</div>
+    <ol id="index"></ol>
+    <div>
+      <div class="cap" style="margin-bottom:4px">Feature set</div>
+      <div class="ab"><span>A · clinical</span><span>B · + tests</span></div>
+    </div>
+    <div class="foot">Kalkhundiya · Kumar · Awasthi<br>UROP 2026</div>
+  </aside>
+
+  <!-- §1 Overview -->
+  <section class="screen" data-id="1">
+    <main>
+      <div class="sec">§1 · OVERVIEW</div>
+      <h2>Telling seven fevers apart from the bedside record</h2>
+      <div class="cap">Authors · department · institution</div>
+      <div class="lines"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="row c3">
+        <div><div class="num">0.87</div><div class="cap">Track A macro-F1</div></div>
+        <div><div class="num">0.94</div><div class="cap">Track B macro-F1</div></div>
+        <div><div class="num">+7</div><div class="cap">points from test results</div></div>
+      </div>
+      <div class="box x hot" style="height:220px" data-go="3">Figure 1 · dot-and-whisker, CV macro-F1 per model, A filled / B hollow<span class="scribble">click → §3</span></div>
+      <div class="row c2">
+        <div class="table"><div><span>Track</span><span>Model</span><span>CV</span><span>Test</span><span>AUC</span></div><div><span>A</span><span>—</span><span>—</span><span>—</span><span>—</span></div><div><span>B</span><span>—</span><span>—</span><span>—</span><span>—</span></div></div>
+        <div class="box x" style="height:110px">Cohort: 7 stacked bars, typical / borrowed / atypical</div>
+      </div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Open like a paper, <b>not a dashboard</b>. Title + abstract first, numbers second.</p>
+      <p class="pen">Three numbers set in the text face, no cards, no icons.</p>
+      <p class="pen">Margin column holds footnotes and caveats on wide screens; drops below on phones.</p>
+      <p class="pen">Fig. 1 shows both tracks on one axis so the gap is the story.</p>
+    </aside>
+  </section>
+
+  <!-- §2 Diagnoses -->
+  <section class="screen" data-id="2">
+    <main>
+      <div class="sec">§2 · THE SEVEN DIAGNOSES</div>
+      <h2>How each diagnosis looks in the data</h2>
+      <div class="chips"><span class="on">Dengue</span><span>Malaria</span><span>Typhoid</span><span>TB</span><span>COVID-19</span><span>Hep B</span><span>Non-specific</span></div>
+      <div class="row c12">
+        <div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="box x" style="height:230px">Signature: 8 strongest features.<br>This class (IQR bar) vs all others (grey bar)</div>
+      </div>
+      <div class="row c2">
+        <div class="box hot" data-go="4" style="height:90px">"Most often mistaken for…" 3 rows from the confusion matrix<span class="scribble">→ §4 filtered</span></div>
+        <div class="box" style="height:90px">Cohort make-up: n, % borrowed, % atypical</div>
+      </div>
+      <div class="table"><div><span>Diagnosis</span><span>Days ill</span><span>Platelets</span><span>ALT</span><span>…</span></div><div><span></span><span></span><span></span><span></span><span></span></div><div><span></span><span></span><span></span><span></span><span></span></div></div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Each diagnosis keeps <b>one colour</b> everywhere (chips, lines, matrix labels).</p>
+      <p class="pen">Signature chart computed from the data, not typed in.</p>
+      <p class="pen">Cross-class table sortable, click row = switch diagnosis.</p>
+    </aside>
+  </section>
+
+  <!-- §3 Models -->
+  <section class="screen" data-id="3">
+    <main>
+      <div class="sec">§3 · MODELS</div>
+      <h2>Six classifiers, one split</h2>
+      <div class="chips"><span class="on">Macro-F1</span><span>Accuracy</span><span>Balanced acc.</span><span>ROC-AUC</span><span>Log loss</span><span>Calibration error</span></div>
+      <div class="box x" style="height:240px">Figure 2 · each CV fold as a dot, mean as a tick, test score as a diamond</div>
+      <div class="table"><div><span>Model ↕</span><span>CV ↕</span><span>Test ↕</span><span>AUC ↕</span><span>Time ↕</span></div><div><span>(selected)</span><span></span><span></span><span></span><span></span></div><div><span></span><span></span><span></span><span></span><span></span></div><div><span></span><span></span><span></span><span></span><span></span></div></div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Show the <b>folds</b>, not only the mean: readers can see the top models overlap.</p>
+      <p class="pen">Plain sentence under the figure: "the top three are within x points".</p>
+      <p class="pen">Click a model row → opens §4 with that model.</p>
+    </aside>
+  </section>
+
+  <!-- §4 Evaluation -->
+  <section class="screen" data-id="4">
+    <main>
+      <div class="sec">§4 · EVALUATION</div>
+      <h2>Where the model is wrong, and how sure it was</h2>
+      <div class="chips"><span>Model ▾</span><span class="on">Counts</span><span>Row %</span></div>
+      <div class="row c21">
+        <div class="box x hot" style="height:250px" data-go="4">7 × 7 matrix, cells clickable<span class="scribble">filters list below</span></div>
+        <div class="box x" style="height:250px">Reliability diagram<br>confidence vs accuracy</div>
+      </div>
+      <div class="row c2">
+        <div class="table"><div><span>Class</span><span>P</span><span>R</span><span>F1</span><span>n</span></div><div><span></span><span></span><span></span><span></span><span></span></div><div><span></span><span></span><span></span><span></span><span></span></div></div>
+        <div class="box" style="height:110px">Error rate by case profile: typical / borrowed / atypical</div>
+      </div>
+      <div class="box" style="height:150px">Error browser: one row per misclassified case → expands to its values next to the typical values for the true and predicted diagnosis</div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Readout line under the matrix in words: "<b>14 of 180</b> dengue cases were called malaria".</p>
+      <p class="pen">Profile table answers "are the errors the hard cases we built in?"</p>
+      <p class="pen">Errors available for <b>every</b> model, not just the selected one.</p>
+    </aside>
+  </section>
+
+  <!-- §5 Features -->
+  <section class="screen" data-id="5">
+    <main>
+      <div class="sec">§5 · FEATURES</div>
+      <h2>Which findings the model leans on</h2>
+      <div class="row c21">
+        <div class="box x" style="height:300px">Permutation importance, top 15, whiskers = SD over 10 shuffles</div>
+        <div class="box x" style="height:300px">Importance by group (history, symptoms, exam, blood, tests)</div>
+      </div>
+      <div class="row c2">
+        <div class="box" style="height:40px">search…</div><div class="box" style="height:40px">group ▾</div>
+      </div>
+      <div class="table"><div><span>Feature</span><span>Unit</span><span>Range</span><span>Spread</span><span>Blank</span></div><div><span></span><span></span><span></span><span>▭━</span><span></span></div><div><span></span><span></span><span></span><span>━▭━</span><span></span></div></div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Click a bar → jumps to that row of the dictionary.</p>
+      <p class="pen">"Spread" = tiny box plot drawn inline, no chart library.</p>
+    </aside>
+  </section>
+
+  <!-- §6 Try a case -->
+  <section class="screen" data-id="6">
+    <main>
+      <div class="sec">§6 · TRY A CASE</div>
+      <h2>Enter a case and watch the probabilities move</h2>
+      <div class="chips"><span>Start from: typical dengue</span><span>malaria</span><span>…</span><span>blank form</span></div>
+      <div class="row c12">
+        <div class="box" style="height:420px">Form in 5 groups (history, symptoms, examination, blood tests, specific tests)<br>severity = 4 little buttons 0 1 2 3<br>yes/no = tick box<br>labs = number + "not sent"</div>
+        <div class="box" style="height:420px">Result (sticky)<br>predicted diagnosis, margin over runner-up<br>7 ranked bars + change since last edit</div>
+      </div>
+      <div class="box x" style="height:200px">Sensitivity: pick one feature, plot all 7 probabilities across its range, dashed line = current value</div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Updates as you type (debounced) – no submit button needed, but keep one.</p>
+      <p class="pen">Say clearly: <b>not a diagnosis</b>, simulated data.</p>
+      <p class="pen">Sweep is one server call (batch), so it's quick.</p>
+    </aside>
+  </section>
+
+  <!-- §7 Data -->
+  <section class="screen" data-id="7">
+    <main>
+      <div class="sec">§7 · DATA</div>
+      <h2>What is in the cohort, and what was checked</h2>
+      <div class="row c3"><div class="box">6,300 cases</div><div class="box">35 + 7 variables</div><div class="box">blank cells</div></div>
+      <div class="box" style="height:170px">Checklist: pass / note / fail with one plain sentence each</div>
+      <div class="box x" style="height:180px">Missing values per column</div>
+    </main>
+    <aside class="margin">
+      <p class="pen">Use words for status ("passed", "note"), not traffic-light emoji.</p>
+      <p class="pen">Explain how blanks are handled (median of training data).</p>
+    </aside>
+  </section>
+
+  <!-- §8 Method -->
+  <section class="screen" data-id="8">
+    <main>
+      <div class="sec">§8 · METHOD</div>
+      <h2>How the study was run</h2>
+      <div class="box" style="height:150px">Numbered steps: simulate → audit → split → cross-validate → select → test → explain</div>
+      <div class="row c2"><div class="box" style="height:100px">Track A</div><div class="box" style="height:100px">Track B</div></div>
+      <div class="box" style="height:110px">Limitations (bulleted, honest)</div>
+      <div class="row c2"><div class="box" style="height:90px">Team: three names</div><div class="box" style="height:90px">Cite: APA / BibTeX + copy</div></div>
+      <div class="box" style="height:70px">Reproduce: 4 commands</div>
+    </main>
+    <aside class="margin">
+      <p class="pen">This is the page a marker reads — keep it complete and plain.</p>
+    </aside>
+  </section>
+</div>
+
+<div class="legend"><span>content block</span><span class="x">chart / figure</span><span class="p">design note</span></div>
+
+<script>
+  const NAMES = ['Overview', 'Diagnoses', 'Models', 'Evaluation', 'Features', 'Try a case', 'Data', 'Method'];
+  const tabs = document.getElementById('tabs');
+  const index = document.getElementById('index');
+  function show(id) {
+    document.querySelectorAll('.screen').forEach((s) => s.classList.toggle('on', s.dataset.id === String(id)));
+    tabs.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i + 1 === +id)));
+    index.querySelectorAll('li').forEach((li, i) => li.classList.toggle('on', i + 1 === +id));
+    history.replaceState(null, '', '#' + id);
+  }
+  NAMES.forEach((n, i) => {
+    const b = document.createElement('button');
+    b.textContent = `${i + 1}. ${n}`;
+    b.onclick = () => show(i + 1);
+    tabs.appendChild(b);
+    const li = document.createElement('li');
+    li.textContent = `§${i + 1}  ${n}`;
+    li.onclick = () => show(i + 1);
+    index.appendChild(li);
+  });
+  document.querySelectorAll('[data-go]').forEach((el) => (el.onclick = () => show(el.dataset.go)));
+  show(+location.hash.slice(1) || 1);
+  window.addEventListener('hashchange', () => show(+location.hash.slice(1) || 1));
+</script>
+</body>
+</html>

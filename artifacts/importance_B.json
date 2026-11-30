@@ -1,0 +1,323 @@
+{
+ "track": "B",
+ "model": "boosting",
+ "repeats": 10,
+ "features": [
+  {
+   "key": "t_malaria_rdt",
+   "label": "Malaria rapid test",
+   "group": "Specific tests",
+   "mean": 0.0364,
+   "sd": 0.0037
+  },
+  {
+   "key": "t_ns1",
+   "label": "Dengue NS1 antigen",
+   "group": "Specific tests",
+   "mean": 0.0325,
+   "sd": 0.0031
+  },
+  {
+   "key": "t_blood_culture",
+   "label": "Blood culture (Salmonella Typhi)",
+   "group": "Specific tests",
+   "mean": 0.0318,
+   "sd": 0.0028
+  },
+  {
+   "key": "t_sars_pcr",
+   "label": "SARS-CoV-2 PCR",
+   "group": "Specific tests",
+   "mean": 0.0306,
+   "sd": 0.003
+  },
+  {
+   "key": "bilirubin",
+   "label": "Bilirubin",
+   "group": "Blood tests",
+   "mean": 0.0304,
+   "sd": 0.0055
+  },
+  {
+   "key": "alt",
+   "label": "ALT",
+   "group": "Blood tests",
+   "mean": 0.0273,
+   "sd": 0.0018
+  },
+  {
+   "key": "cough_days",
+   "label": "Days of cough",
+   "group": "Symptoms",
+   "mean": 0.023,
+   "sd": 0.0034
+  },
+  {
+   "key": "fever_days",
+   "label": "Days of fever",
+   "group": "History",
+   "mean": 0.0156,
+   "sd": 0.0032
+  },
+  {
+   "key": "t_tb_naat",
+   "label": "Sputum TB NAAT",
+   "group": "Specific tests",
+   "mean": 0.0151,
+   "sd": 0.0033
+  },
+  {
+   "key": "crp",
+   "label": "CRP",
+   "group": "Blood tests",
+   "mean": 0.0149,
+   "sd": 0.0026
+  },
+  {
+   "key": "platelets",
+   "label": "Platelets",
+   "group": "Blood tests",
+   "mean": 0.0121,
+   "sd": 0.0033
+  },
+  {
+   "key": "spo2",
+   "label": "Oxygen saturation",
+   "group": "Examination",
+   "mean": 0.0115,
+   "sd": 0.0014
+  },
+  {
+   "key": "t_hbsag",
+   "label": "HBsAg",
+   "group": "Specific tests",
+   "mean": 0.0086,
+   "sd": 0.0018
+  },
+  {
+   "key": "days_ill",
+   "label": "Days unwell",
+   "group": "History",
+   "mean": 0.0074,
+   "sd": 0.0021
+  },
+  {
+   "key": "t_anti_hbc_igm",
+   "label": "Anti-HBc IgM",
+   "group": "Specific tests",
+   "mean": 0.0061,
+   "sd": 0.0014
+  },
+  {
+   "key": "lymph_pct",
+   "label": "Lymphocytes",
+   "group": "Blood tests",
+   "mean": 0.0059,
+   "sd": 0.0021
+  },
+  {
+   "key": "wbc",
+   "label": "White cell count",
+   "group": "Blood tests",
+   "mean": 0.0053,
+   "sd": 0.0016
+  },
+  {
+   "key": "temp_c",
+   "label": "Temperature",
+   "group": "Examination",
+   "mean": 0.0052,
+   "sd": 0.0021
+  },
+  {
+   "key": "breathless",
+   "label": "Breathlessness",
+   "group": "Symptoms",
+   "mean": 0.0051,
+   "sd": 0.0009
+  },
+  {
+   "key": "resp_rate",
+   "label": "Respiratory rate",
+   "group": "Examination",
+   "mean": 0.0038,
+   "sd": 0.0017
+  },
+  {
+   "key": "abdominal_pain",
+   "label": "Abdominal pain",
+   "group": "Symptoms",
+   "mean": 0.0035,
+   "sd": 0.0016
+  },
+  {
+   "key": "chills",
+   "label": "Shaking chills",
+   "group": "Symptoms",
+   "mean": 0.0025,
+   "sd": 0.0014
+  },
+  {
+   "key": "mosquito_bites",
+   "label": "Frequent mosquito bites",
+   "group": "History",
+   "mean": 0.0023,
+   "sd": 0.0012
+  },
+  {
+   "key": "pulse",
+   "label": "Pulse",
+   "group": "Examination",
+   "mean": 0.002,
+   "sd": 0.002
+  },
+  {
+   "key": "anosmia",
+   "label": "Loss of smell or taste",
+   "group": "Symptoms",
+   "mean": 0.0018,
+   "sd": 0.0009
+  },
+  {
+   "key": "age",
+   "label": "Age",
+   "group": "History",
+   "mean": 0.0016,
+   "sd": 0.002
+  },
+  {
+   "key": "sick_contact",
+   "label": "Contact with a coughing person",
+   "group": "History",
+   "mean": 0.0016,
+   "sd": 0.0007
+  },
+  {
+   "key": "haemoglobin",
+   "label": "Haemoglobin",
+   "group": "Blood tests",
+   "mean": 0.0015,
+   "sd": 0.0015
+  },
+  {
+   "key": "myalgia",
+   "label": "Muscle aches",
+   "group": "Symptoms",
+   "mean": 0.0006,
+   "sd": 0.0012
+  },
+  {
+   "key": "weight_loss",
+   "label": "Weight loss",
+   "group": "Symptoms",
+   "mean": 0.0003,
+   "sd": 0.0009
+  },
+  {
+   "key": "unsafe_water",
+   "label": "Untreated water or street food",
+   "group": "History",
+   "mean": 0.0001,
+   "sd": 0.001
+  },
+  {
+   "key": "diarrhoea",
+   "label": "Diarrhoea",
+   "group": "Symptoms",
+   "mean": 0.0001,
+   "sd": 0.0004
+  },
+  {
+   "key": "rash",
+   "label": "Rash",
+   "group": "Symptoms",
+   "mean": 0.0001,
+   "sd": 0.0011
+  },
+  {
+   "key": "sex_male",
+   "label": "Male sex",
+   "group": "History",
+   "mean": 0.0,
+   "sd": 0.0
+  },
+  {
+   "key": "headache",
+   "label": "Headache",
+   "group": "Symptoms",
+   "mean": 0.0,
+   "sd": 0.0008
+  },
+  {
+   "key": "night_sweats",
+   "label": "Night sweats",
+   "group": "Symptoms",
+   "mean": -0.0,
+   "sd": 0.0
+  },
+  {
+   "key": "travel_endemic",
+   "label": "Recent travel to endemic area",
+   "group": "History",
+   "mean": -0.0003,
+   "sd": 0.0011
+  },
+  {
+   "key": "retro_orbital_pain",
+   "label": "Pain behind the eyes",
+   "group": "Symptoms",
+   "mean": -0.0003,
+   "sd": 0.0007
+  },
+  {
+   "key": "arthralgia",
+   "label": "Joint pain",
+   "group": "Symptoms",
+   "mean": -0.0008,
+   "sd": 0.0025
+  },
+  {
+   "key": "jaundice",
+   "label": "Yellow eyes or skin",
+   "group": "Symptoms",
+   "mean": -0.0009,
+   "sd": 0.0014
+  },
+  {
+   "key": "vomiting",
+   "label": "Vomiting",
+   "group": "Symptoms",
+   "mean": -0.0014,
+   "sd": 0.0007
+  },
+  {
+   "key": "systolic_bp",
+   "label": "Systolic blood pressure",
+   "group": "Examination",
+   "mean": -0.0021,
+   "sd": 0.0011
+  }
+ ],
+ "groups": [
+  {
+   "group": "Specific tests",
+   "total": 0.1611
+  },
+  {
+   "group": "Blood tests",
+   "total": 0.0974
+  },
+  {
+   "group": "Symptoms",
+   "total": 0.037
+  },
+  {
+   "group": "History",
+   "total": 0.0286
+  },
+  {
+   "group": "Examination",
+   "total": 0.0225
+  }
+ ]
+}

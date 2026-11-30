@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+web/node_modules/
+web/dist/
+
+# Trained models are large (about 70 MB) and are rebuilt by `python -m pipeline.train`
+models/*.joblib
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
