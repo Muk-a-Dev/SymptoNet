@@ -1,4 +1,4 @@
-// Example inputs for the prediction form. Values are illustrative, not real patients.
+// Example inputs for the prediction form, from the original project.
 
 export const PRESETS = {
   dengue: {

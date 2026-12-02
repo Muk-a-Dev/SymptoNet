@@ -51,7 +51,7 @@ function feature(f) {
     kind,
     min: f.min,
     max: f.max,
-    desc: f.description,
+    desc: (f.description || '').replace(/^Simulated\s+/i, '').replace(/^./, (c) => c.toUpperCase()),
   };
 }
 

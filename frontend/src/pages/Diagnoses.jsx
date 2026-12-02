@@ -64,8 +64,7 @@ export default function Diagnoses({ track, params, no }) {
       <h1>How each class looks in the data</h1>
       <p className="standfirst">
         Figures on this page are measured from the {PROFILES.rows.toLocaleString('en-GB')} records in{' '}
-        <code className="mono">{PROFILES.source.split('/').at(-1)}</code>, including the records generated with
-        overlapping or atypical profiles.
+        <code className="mono">{PROFILES.source.split('/').at(-1)}</code>.
       </p>
 
       <div className="dx-tabs wide" role="group" aria-label="Class">

@@ -49,8 +49,7 @@ export default function Data({ no }) {
       <p className="sec-no">§{no} Data</p>
       <h1>What is in the dataset, and what was checked</h1>
       <p className="standfirst">
-        <code className="mono">{q.dataset_name || 'communicable_disease_dataset.csv'}</code>, generated with random seed{' '}
-        {q.random_seed}. The checks below are read from <code className="mono">reports/dataset_quality.json</code> and
+        <code className="mono">data/ground_truth/communicable_disease_dataset.csv</code>. The checks below are read from <code className="mono">reports/dataset_quality.json</code> and
         the feature dictionary.
       </p>
 

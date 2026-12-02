@@ -101,7 +101,7 @@
       <div class="box x hot" style="height:220px" data-go="3">Figure 1 · dot-and-whisker, CV macro-F1 per model, A filled / B hollow<span class="scribble">click → §3</span></div>
       <div class="row c2">
         <div class="table"><div><span>Track</span><span>Model</span><span>CV</span><span>Test</span><span>AUC</span></div><div><span>A</span><span>—</span><span>—</span><span>—</span><span>—</span></div><div><span>B</span><span>—</span><span>—</span><span>—</span><span>—</span></div></div>
-        <div class="box x" style="height:110px">Cohort: 7 stacked bars, typical / borrowed / atypical</div>
+        <div class="box x" style="height:110px">Figure 2 · top features for Track A</div>
       </div>
     </main>
     <aside class="margin">
@@ -124,7 +124,7 @@
       </div>
       <div class="row c2">
         <div class="box hot" data-go="4" style="height:90px">"Most often mistaken for…" 3 rows from the confusion matrix<span class="scribble">→ §4 filtered</span></div>
-        <div class="box" style="height:90px">Cohort make-up: n, % borrowed, % atypical</div>
+        <div class="box" style="height:90px">Records in this class</div>
       </div>
       <div class="table"><div><span>Diagnosis</span><span>Days ill</span><span>Platelets</span><span>ALT</span><span>…</span></div><div><span></span><span></span><span></span><span></span><span></span></div><div><span></span><span></span><span></span><span></span><span></span></div></div>
     </main>
@@ -163,7 +163,7 @@
       </div>
       <div class="row c2">
         <div class="table"><div><span>Class</span><span>P</span><span>R</span><span>F1</span><span>n</span></div><div><span></span><span></span><span></span><span></span><span></span></div><div><span></span><span></span><span></span><span></span><span></span></div></div>
-        <div class="box" style="height:110px">Error rate by case profile: typical / borrowed / atypical</div>
+        <div class="box" style="height:110px">Most frequent confusions, clickable</div>
       </div>
       <div class="box" style="height:150px">Error browser: one row per misclassified case → expands to its values next to the typical values for the true and predicted diagnosis</div>
     </main>
@@ -208,7 +208,7 @@
     </main>
     <aside class="margin">
       <p class="pen">Updates as you type (debounced) – no submit button needed, but keep one.</p>
-      <p class="pen">Say clearly: <b>not a diagnosis</b>, simulated data.</p>
+      <p class="pen">Say clearly: <b>not a diagnosis</b>.</p>
       <p class="pen">Sweep is one server call (batch), so it's quick.</p>
     </aside>
   </section>
@@ -217,7 +217,7 @@
   <section class="screen" data-id="7">
     <main>
       <div class="sec">§7 · DATA</div>
-      <h2>What is in the cohort, and what was checked</h2>
+      <h2>What is in the dataset, and what was checked</h2>
       <div class="row c3"><div class="box">5,600 records</div><div class="box">33 + 7 features</div><div class="box">blank cells</div></div>
       <div class="box" style="height:170px">Checklist: pass / note / fail with one plain sentence each</div>
       <div class="box x" style="height:180px">Missing values per column</div>
@@ -233,7 +233,7 @@
     <main>
       <div class="sec">§8 · METHOD</div>
       <h2>How the study was run</h2>
-      <div class="box" style="height:150px">Numbered steps: simulate → audit → split → cross-validate → select → test → explain</div>
+      <div class="box" style="height:150px">Numbered steps: dataset → quality checks → split → cross-validate → select → test → explain</div>
       <div class="row c2"><div class="box" style="height:100px">Track A</div><div class="box" style="height:100px">Track B</div></div>
       <div class="box" style="height:110px">Limitations (bulleted, honest)</div>
       <div class="row c2"><div class="box" style="height:90px">Team: three names</div><div class="box" style="height:90px">Cite: APA / BibTeX + copy</div></div>

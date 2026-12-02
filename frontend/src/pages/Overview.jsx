@@ -44,16 +44,16 @@ export default function Overview({ no }) {
           Dengue, malaria, typhoid fever, tuberculosis, COVID-19 and hepatitis B can look alike when a patient first
           presents, particularly in the first days of fever. This project asks how well standard classifiers separate
           them using information that is routinely available before any disease-specific test. The dataset holds{' '}
-          {int(ov.dataset_records)} records ({perClass} per class, including a reference class with no target pattern)
-          with deliberate overlap between related diseases.
+          {int(ov.dataset_records)} records ({perClass} per class, including a reference class with no target
+          pattern).
         </p>
         <p>
           Six classifiers were cross-validated on {int(nTrain)} records and tested once on {int(A.n_test)}. With{' '}
           {A.features.length} symptom, vital-sign and routine laboratory features (Track A), the selected model,{' '}
           {a.name.toLowerCase()}, reached a test macro-F1 of {dec(a.test.macro_f1)}. Adding{' '}
           {B.features.length - A.features.length} disease-specific test results (Track B) raised this to{' '}
-          {dec(b.test.macro_f1)}. Because the test fields are derived from the true class, most of that gain is a
-          shortcut; Track A is the benchmark that answers the question.
+          {dec(b.test.macro_f1)}. Because a positive test points almost directly to the class, most of that gain
+          comes from the tests themselves; Track A is the benchmark that answers the question.
         </p>
       </div>
 

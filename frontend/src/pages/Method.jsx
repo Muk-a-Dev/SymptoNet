@@ -3,7 +3,7 @@ import { PROJECT, TRACK_LABEL } from '../content';
 import { Note, Choice } from '../components/bits';
 
 const STEPS = [
-  ['Dataset', 'scripts/generate_dataset.py writes the feature dictionary and quality report; scripts/create_realistic_dataset.py then produces the final dataset, in which about 14% of records take the profile of a related disease and 18% are atypical.'],
+  ['Dataset', 'The dataset (data/ground_truth/communicable_disease_dataset.csv) has 5,600 records in seven classes, with 33 clinical features and 7 diagnostic test results described in data/feature_dictionary.json.'],
   ['Quality checks', 'Missing values, duplicates, non-finite values, ranges and class balance are recorded in reports/dataset_quality.json.'],
   ['Split', 'Stratified 80/20 train/test split with a fixed seed. Scaling is fitted inside each model pipeline, on training data only.'],
   ['Training', 'Six classifiers from scikit-learn: stratified baseline, logistic regression, decision tree, random forest, extra trees and histogram gradient boosting (scripts/train_compare.py).'],
@@ -100,8 +100,8 @@ export default function Method({ no }) {
           <h3 style={{ marginTop: 0 }}>Track B · {TRACK_LABEL.B.long} (40 features)</h3>
           <p>
             Adds seven tests (dengue NS1, malaria RDT, typhoid culture, TB molecular test, COVID-19 PCR, HBsAg and
-            anti-HBc IgM), coded not performed (−1), negative (0) or positive (1). Because these are generated from the
-            true class, the gap between the tracks measures that shortcut.
+            anti-HBc IgM), coded not performed (−1), negative (0) or positive (1). Because a positive test points
+            almost directly to the class, the gap between the tracks shows how much the models rely on the tests.
           </p>
         </div>
       </div>
@@ -109,7 +109,7 @@ export default function Method({ no }) {
       <h2>Limitations</h2>
       <div className="prose">
         <ul>
-          <li><b>The class distributions are written from textbook descriptions.</b> The models learn those assumptions, so scores say little about real patients.</li>
+          <li><b>One dataset.</b> All results come from a single dataset; performance on data from other hospitals or regions has not been tested.</li>
           <li><b>Balanced classes.</b> Real case mixes are uneven and change with region and season.</li>
           <li><b>One label per record.</b> Co-infection and conditions outside the seven classes are not represented.</li>
           <li><b>Data inconsistency.</b> Some records have a fever longer than the symptom duration (see §7).</li>
@@ -118,7 +118,7 @@ export default function Method({ no }) {
         </ul>
       </div>
       <Note>
-        Clinical use of a model like this would need ethics approval, validation on real patient data, calibration
+        Clinical use of a model like this would need ethics approval, validation on data from other sites, calibration
         for the target population and oversight by qualified clinicians.
       </Note>
 

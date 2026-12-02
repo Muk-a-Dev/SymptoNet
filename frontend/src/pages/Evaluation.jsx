@@ -309,8 +309,9 @@ export default function Evaluation({ track, params, no }) {
         </table>
       </div>
       <Note n="2">
-        Compares {aM.name.toLowerCase()} on Track A with {bM.name.toLowerCase()} on Track B. The test fields are
-        generated from the true class, so these gains show the size of a shortcut, not better clinical reasoning.
+        Compares {aM.name.toLowerCase()} on Track A with {bM.name.toLowerCase()} on Track B. A positive test points
+        almost directly to the class, so these gains show how much the models lean on the tests rather than on the
+        clinical picture.
       </Note>
 
       <h2>

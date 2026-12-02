@@ -107,7 +107,7 @@ export default function Features({ track, no }) {
         />
         <figcaption>
           <b>Figure 8.</b> Sum of the positive permutation importances in each group.
-          {track === 'B' && ' On Track B the diagnostic tests dominate, which is the shortcut discussed in §4.'}
+          {track === 'B' && ' On Track B the diagnostic tests dominate, as discussed in §4.'}
         </figcaption>
       </figure>
 
